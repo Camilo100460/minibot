@@ -1,8 +1,8 @@
 import axios from 'axios'
 import { searchYouTubeFirst } from '../lib/youtube-search.js'
 
-// Clave de la API de NaufraBot, definida en la variable de entorno NAUFRA_API_KEY
-const NAUFRA_KEY = process.env.NAUFRA_API_KEY || ''
+// 🔑 API de NaufraBot (usa la variable de entorno si existe)
+const NAUFRA_KEY = process.env.NAUFRA_API_KEY || 'KachowBot95'
 const API_URL = 'https://api.naufrabot.com/ytmp4'
 const MAX_BYTES = 60 * 1024 * 1024
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
