@@ -1,0 +1,105 @@
+{
+  "activo": false,
+  "ronda": 4,
+  "equipos": [
+    {
+      "id": "t328573e80f",
+      "nombre": "PATOS",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_t328573e80f.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "t7774ebedcc",
+      "nombre": "FIER",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_t7774ebedcc.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "t05f39d8aef",
+      "nombre": "KS",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_t05f39d8aef.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "tec65ba803d",
+      "nombre": "BESEL",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_tec65ba803d.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "t794b2f1de4",
+      "nombre": "TIRANA",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_t794b2f1de4.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "t49ca408b5d",
+      "nombre": "ELBASANI",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_t49ca408b5d.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "tf668d2179e",
+      "nombre": "FFC",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_tf668d2179e.png",
+      "owner": "573146680977@s.whatsapp.net"
+    },
+    {
+      "id": "td3789a3f91",
+      "nombre": "KF",
+      "logo": "scrim-data\\logos\\llaves_120363431513431872_g_us_td3789a3f91.png",
+      "owner": "573146680977@s.whatsapp.net"
+    }
+  ],
+  "resultados": {
+    "1": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "2": [
+      2,
+      1
+    ],
+    "3": [
+      2
+    ]
+  },
+  "salas": {
+    "1": [
+      {
+        "id": "t7774ebedcc",
+        "motivo": "sorteo"
+      },
+      {
+        "id": "tec65ba803d",
+        "motivo": "sorteo"
+      },
+      {
+        "id": "t794b2f1de4",
+        "motivo": "sorteo"
+      },
+      {
+        "id": "tf668d2179e",
+        "motivo": "sorteo"
+      }
+    ],
+    "2": [
+      {
+        "id": "t328573e80f",
+        "motivo": "regla"
+      },
+      {
+        "id": "td3789a3f91",
+        "motivo": "regla"
+      }
+    ],
+    "3": [
+      {
+        "id": "tec65ba803d",
+        "motivo": "sorteo"
+      }
+    ]
+  }
+}

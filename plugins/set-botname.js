@@ -6,7 +6,7 @@ let handler = async (m, { conn, usedPrefix, command, text, args }) => {
   const botActual = conn.user?.jid?.split('@')[0].replace(/\D/g, '')
   const configPath = join('./Serbot', botActual, 'config.json')
 
-  let nombreBot = global.namebot || 'MAY-BOT'
+  let nombreBot = global.namebot || 'Mini Bot'
 
   if (fs.existsSync(configPath)) {
     try {

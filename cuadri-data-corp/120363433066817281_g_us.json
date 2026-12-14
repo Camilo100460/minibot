@@ -1,0 +1,32 @@
+{
+  "activo": true,
+  "equipos": {
+    "tb36bad896e": {
+      "nombre": "9691 SECRET CLAN",
+      "logo": "cuadri-data-corp\\logos\\120363433066817281_g_us_tb36bad896e.png",
+      "color": "negro",
+      "owner": "26666668999@s.whatsapp.net"
+    },
+    "t2173d6b3c6": {
+      "nombre": "9691 7VEN CREW",
+      "logo": "cuadri-data-corp\\logos\\120363433066817281_g_us_t2173d6b3c6.png",
+      "color": "blanco",
+      "owner": "26666668999@s.whatsapp.net"
+    },
+    "t89b8a4c85e": {
+      "nombre": "9691 KRAKEN GAMING",
+      "logo": "cuadri-data-corp\\logos\\120363433066817281_g_us_t89b8a4c85e.png",
+      "color": "rojo",
+      "owner": "26666668999@s.whatsapp.net"
+    },
+    "t3c2ad0c05d": {
+      "nombre": "9691 KØNGS",
+      "logo": "cuadri-data-corp\\logos\\120363433066817281_g_us_t3c2ad0c05d.png",
+      "color": "amarillo",
+      "owner": "26666668999@s.whatsapp.net"
+    }
+  },
+  "salas": {},
+  "ganador": null,
+  "clave": "1239"
+}

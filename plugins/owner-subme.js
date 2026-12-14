@@ -38,7 +38,7 @@ let handler = async (m, { conn, usedPrefix, command, args, text, isOwner }) => {
 
 
 
-> PAIN COMMUNITY`
+> ${global.namebot || 'Mini Bot'}`
 
     
     let sentCount = 0
@@ -75,7 +75,7 @@ let handler = async (m, { conn, usedPrefix, command, args, text, isOwner }) => {
 
 
 
-> PAIN COMMUNITY`
+> ${global.namebot || 'Mini Bot'}`
 
     await conn.sendMessage(m.chat, {
       text: confirmationMessage,

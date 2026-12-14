@@ -1,4 +1,5 @@
 import { addExif } from '../lib/sticker.js'
+import { audioDeSticker, enviarStickerConSonido } from '../lib/sticker-sonido.js'
 
 /**
  * Cambia packname/autor de un sticker (estático o animado) sin re-encodear.
@@ -23,7 +24,7 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
         m.chat,
         `*[❗] Responde a un *sticker* (normal o animado) con el comando.*\n\n` +
           `Ejemplos:\n` +
-          `> ${usedPrefix + command} MAY-BOT|Sunkovv\n` +
+          `> ${usedPrefix + command} ${global.packname || 'Mi Bot'}|${global.author || 'Autor'}\n` +
           `> ${usedPrefix + command} Mi Pack\n` +
           `> ${usedPrefix + command} Mi Pack|`,
         m,
@@ -57,7 +58,7 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
       return conn.reply(
         m.chat,
         `*[❗] Debes indicar al menos el *nombre* del pack.*\n\n` +
-          `Ejemplo: ${usedPrefix + command} MAY-BOT|Sunkovv`,
+          `Ejemplo: ${usedPrefix + command} ${global.packname || 'Mi Bot'}|${global.author || 'Autor'}`,
         m,
         global.rcanal
       )
@@ -73,15 +74,20 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
    
     const finalSticker = await addExif(buffer, packname, author)
 
-    await conn.sendFile(
-      m.chat,
-      finalSticker,
-      'sticker.webp',
-      '',
-      m,
-      null,
-      global.rcanal
-    )
+    const audio = audioDeSticker((q.msg || q).fileSha256)
+    if (audio) {
+      await enviarStickerConSonido(conn, m.chat, finalSticker, { raw: audio }, 7, { quoted: m })
+    } else {
+      await conn.sendFile(
+        m.chat,
+        finalSticker,
+        'sticker.webp',
+        '',
+        m,
+        null,
+        global.rcanal
+      )
+    }
   } catch (e) {
     console.error('[delmeta]', e)
     return conn.reply(

@@ -1,9 +1,23 @@
 process.env['NODE_TLS_REJECT_UNAUTHORIZED'] = '1'
 
+function isTransientUndiciReset(error) {
+  const message = String(error?.message || error || '')
+  const causeCode = String(error?.cause?.code || '')
+  const stack = String(error?.stack || '')
+  const hasUndiciTrace = stack.includes('node:internal/deps/undici/undici')
+  const hasTerminated = /terminated/i.test(message)
+  const hasReset = causeCode === 'ECONNRESET' || /ECONNRESET/i.test(message)
+  return hasUndiciTrace && (hasTerminated || hasReset)
+}
+
 process.on('unhandledRejection', (reason) => {
   const msg = reason?.message || String(reason || '')
   if (msg.includes('sharp') || msg.includes('android-arm64')) {
     console.error('[sharp] rechazo controlado (imagen):', msg.split('\n')[0])
+    return
+  }
+  if (isTransientUndiciReset(reason)) {
+    console.warn('[red] conexión cerrada por el servidor remoto (ECONNRESET). Reintentando en próximos eventos.')
     return
   }
   console.error('unhandledRejection', reason)
@@ -20,11 +34,12 @@ import * as ws from 'ws'
 import { readdirSync, statSync, unlinkSync, existsSync, readFileSync, watch, mkdirSync } from 'fs'
 import yargs from 'yargs'
 import chalk from 'chalk'
-import syntaxerror from 'syntax-error'
+import { checkPluginSyntax } from './lib/plugin-syntax.js'
 import { format } from 'util'
 import pino from 'pino'
 import { Boom } from '@hapi/boom'
 import { makeWASocket, protoType, serialize } from './lib/simple.js'
+import { instalarStickerSonido } from './lib/sticker-sonido.js'
 import { initViewOnceAntiListener } from './lib/viewOnce.js'
 import { Low, JSONFile } from 'lowdb'
 import lodash from 'lodash' 
@@ -37,6 +52,7 @@ const {
   DisconnectReason,
   useMultiFileAuthState,
   fetchLatestBaileysVersion,
+  fetchLatestWaWebVersion,
   Browsers,
   makeCacheableSignalKeyStore,
   jidNormalizedUser,
@@ -140,7 +156,12 @@ global.loadDatabase = async function loadDatabase() {
 global.authFile = `sessions`
 const { state, saveCreds } = await useMultiFileAuthState(global.authFile)
 
-const { version } = await fetchLatestBaileysVersion()
+let version
+try {
+  ;({ version } = await fetchLatestWaWebVersion())
+} catch {
+  ;({ version } = await fetchLatestBaileysVersion())
+}
 
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout })
 const question = (texto) => new Promise((resolver) => rl.question(texto, resolver))
@@ -176,6 +197,7 @@ const connectionOptions = {
   },
 }
 
+instalarStickerSonido()
 global.conn = makeWASocket(connectionOptions)
 /** Alias vivo del socket principal (se actualiza en reloadHandler). */
 let conn = global.conn
@@ -280,14 +302,27 @@ async function connectionUpdate(update) {
   }
   const reason = new Boom(lastDisconnect?.error)?.output?.statusCode
   if (reason === 405) {
+    global.reset405 = (global.reset405 || 0) + 1
+    if (global.reset405 > 3) {
+      if (global.reset405 === 4) {
+        console.log(
+          chalk.bold.redBright(
+            `Error 405 repetido: WhatsApp rechazó el registro. Actualiza Baileys (npm update @whiskeysockets/baileys), borra la carpeta de sesión y ejecuta npm start.`
+          )
+        )
+      }
+      return
+    }
     if (existsSync('./sessions/creds.json')) unlinkSync('./sessions/creds.json')
     console.log(
       chalk.bold.redBright(
-        `Conexión reemplazada, por favor espera un momento. Reiniciando...\nSi aparecen errores, vuelve a iniciar con: npm start`
+        `Conexión rechazada (405), reiniciando (${global.reset405}/3)...\nSi aparecen errores, vuelve a iniciar con: npm start`
       )
     )
-    process.send('reset')
+    process.send?.('reset')
+    return
   }
+  if (connection === 'open') global.reset405 = 0
   if (connection === 'close') {
     switch (reason) {
       case DisconnectReason.badSession:
@@ -319,7 +354,13 @@ async function connectionUpdate(update) {
   }
 }
 
-process.on('uncaughtException', console.error)
+process.on('uncaughtException', (error) => {
+  if (isTransientUndiciReset(error)) {
+    console.warn('[red] solicitud HTTP abortada (undici/ECONNRESET). Se omite por ser transitorio.')
+    return
+  }
+  console.error(error)
+})
 
 let isInit = true
 let handler = await import('./handler.js')
@@ -433,10 +474,7 @@ global.reload = async (_ev, filename) => {
       }
     } else conn.logger.info(`New plugin - '${filename}'`)
 
-    const err = syntaxerror(readFileSync(dir), filename, {
-      sourceType: 'module',
-      allowAwaitOutsideFunction: true,
-    })
+    const err = checkPluginSyntax(readFileSync(dir), filename)
     if (err) conn.logger.error(`Syntax error while loading '${filename}':\n${format(err)}`)
     else {
       try {
@@ -513,7 +551,7 @@ global.reconnectSubBots = async function() {
         })
         console.log(chalk.green(`Sub-bot ${folder} reconectado exitosamente`))
       } else {
-        console.log(chalk.red(`No se pudo importar MAY-BOT para ${folder}`))
+        console.log(chalk.red(`No se pudo importar ${global.namebot || 'Mini Bot'} para ${folder}`))
       }
 
      

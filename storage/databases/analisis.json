@@ -1,0 +1,546 @@
+[
+  {
+    "materia": "Tensorial",
+    "tema": "Gradiente de deformación",
+    "pregunta": "¿Qué hace el gradiente de deformación F, con F_ij = ∂x_i/∂X_j?",
+    "opciones": {
+      "A": "Transforma segmentos de la referencia en segmentos actuales: dx = F dX",
+      "B": "Transforma la normal de la referencia en la normal actual: n = F n₀",
+      "C": "Da directamente el esfuerzo de Cauchy a partir de la fuerza",
+      "D": "Mide únicamente el cambio de volumen"
+    },
+    "respuesta": "A",
+    "explicacion": "F es la matriz jacobiana del movimiento x = x(X, t) y transforma elementos de línea: dx = F dX. Su inversa hace el camino contrario: dX = F⁻¹dx. La columna j de F es F e_j, la imagen del segmento unitario que apuntaba en e_j. El cambio de volumen lo mide su determinante J, no F completo. La normal NO se transforma con F (opción B es el error típico).",
+    "pagina": 4,
+    "conceptos_clave": ["gradiente de deformación", "elemento de línea", "dx = F dX"],
+    "ejemplo_practico": "Ejemplo: en la cizalladura simple x₁ = X₁ + kt·X₂, F tiene un 1 en la diagonal y kt en la posición (1,2).",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Jacobiano",
+    "pregunta": "Si en un punto J = det F = 0,5, ¿qué ocurre con el material en ese punto?",
+    "opciones": {
+      "A": "Se expande al doble de su volumen",
+      "B": "Conserva su volumen",
+      "C": "Es imposible, porque J nunca puede ser menor que 1",
+      "D": "Se comprime a la mitad de su volumen"
+    },
+    "respuesta": "D",
+    "explicacion": "Como dV = J dV₀, con J = 0,5 el volumen actual es la mitad del inicial. J > 1 expande, J < 1 comprime y J = 1 conserva el volumen. Siempre se cumple J > 0, pero puede ser menor que 1.",
+    "pagina": 4,
+    "conceptos_clave": ["jacobiano", "cambio de volumen", "dV = J dV₀"],
+    "ejemplo_practico": "Ejemplo: el bloque del ejercicio final tiene J = 2, o sea que duplica su volumen.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Cizalladura simple y volumen",
+    "pregunta": "Para la cizalladura simple x₁ = X₁ + kt·X₂, x₂ = X₂, x₃ = X₃, ¿cuánto vale J?",
+    "opciones": {
+      "A": "1 + kt",
+      "B": "kt",
+      "C": "1, porque F es triangular con unos en la diagonal y el volumen se conserva",
+      "D": "0"
+    },
+    "respuesta": "C",
+    "explicacion": "F = [[1, kt, 0],[0, 1, 0],[0, 0, 1]] es triangular, así que su determinante es el producto de la diagonal: 1·1·1 = 1. El cubo se convierte en un paralelogramo (prisma) con la misma base y la misma altura, por eso el volumen no cambia.",
+    "pagina": 3,
+    "conceptos_clave": ["cizalladura simple", "matriz triangular", "jacobiano"],
+    "ejemplo_practico": "Ejemplo: baraja de cartas empujada por arriba; las cartas se corren pero el volumen del mazo es el mismo.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Esfuerzo de Cauchy",
+    "pregunta": "¿Qué representa el vector de esfuerzo de Cauchy t = Tn?",
+    "opciones": {
+      "A": "La fuerza real dividida por el área inicial",
+      "B": "La fuerza real por unidad de área actual (esfuerzo “verdadero”)",
+      "C": "Una fuerza ficticia devuelta a la configuración de referencia",
+      "D": "La fuerza dividida por el volumen actual"
+    },
+    "respuesta": "B",
+    "explicacion": "En Cauchy, df = t dA: t es la fuerza real sobre el área real (actual), con n la normal actual. El tensor T es simétrico por el balance de momento angular y también se escribe σ. La opción A describe el primer Piola–Kirchhoff y la C el segundo.",
+    "pagina": 8,
+    "conceptos_clave": ["Cauchy", "vector de esfuerzo", "df = t dA"],
+    "ejemplo_practico": "Ejemplo: en la barra en tracción, Cauchy = 100 MPa es la fuerza dividida por la sección ya reducida.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Por qué otros tensores de esfuerzo",
+    "pregunta": "¿Por qué en sólidos con grandes deformaciones se usan los tensores de Piola–Kirchhoff en vez del de Cauchy?",
+    "opciones": {
+      "A": "Porque Cauchy no es un tensor",
+      "B": "Porque los P–K son siempre más grandes que Cauchy",
+      "C": "Porque la forma actual (n, dA) es justo lo que se quiere calcular, mientras que la pieza sin deformar (n₀, dA₀) sí se conoce",
+      "D": "Porque los P–K no dependen del gradiente de deformación"
+    },
+    "respuesta": "C",
+    "explicacion": "Cauchy usa el área actual, que no se conoce de antemano. Lo conocido es la configuración de referencia, y las ecuaciones constitutivas de sólidos se escriben naturalmente allí. Por eso se deja df igual y se cambia n dA por n₀ dA₀ usando Nanson. Los P–K sí dependen de F y J.",
+    "pagina": 9,
+    "conceptos_clave": ["configuración de referencia", "Nanson", "ley constitutiva"],
+    "ejemplo_practico": "Ejemplo: al diseñar una pieza se conoce la geometría sin deformar y se calcula la deformada a partir de ella.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Magnitud de t₀ frente a t",
+    "pregunta": "Si el área actual es mayor que la inicial (dA > dA₀), ¿cómo se comparan |t₀| y |t|?",
+    "opciones": {
+      "A": "|t₀| > |t|",
+      "B": "|t₀| = |t|",
+      "C": "|t₀| < |t|",
+      "D": "No se pueden comparar"
+    },
+    "respuesta": "A",
+    "explicacion": "De df = t dA = t₀ dA₀ se obtiene t₀ = (dA/dA₀) t, y t₀ tiene la misma dirección que t. Si dA > dA₀ el factor es mayor que 1 y |t₀| > |t|: la misma fuerza repartida sobre menos área da más esfuerzo.",
+    "pagina": 13,
+    "conceptos_clave": ["primer P–K", "relación de áreas", "df = t₀ dA₀"],
+    "ejemplo_practico": "Ejemplo: en el ejercicio final dA = √5 > dA₀ = 1, así que |t₀| = 100 > |t| = 44,72 MPa.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Ecuación de movimiento en la referencia",
+    "pregunta": "¿Cuál es la ecuación de movimiento escrita con el primer tensor de Piola–Kirchhoff?",
+    "opciones": {
+      "A": "div T₀ + ρ B = ρ a, con derivadas respecto a x",
+      "B": "Div T₀ + ρ₀ B = ρ₀ a, con derivadas respecto a X y densidad inicial ρ₀",
+      "C": "Div T̃ = ρ₀ a, sin fuerzas de cuerpo",
+      "D": "T₀ = F T̃, sin derivadas"
+    },
+    "respuesta": "B",
+    "explicacion": "Con Cauchy la ecuación es div T + ρB = ρa. Con T₀ tiene la misma forma, pero las derivadas se toman respecto a las coordenadas de referencia X_m y se usa la densidad de la configuración de referencia ρ₀: Div T₀ + ρ₀B = ρ₀a.",
+    "pagina": 13,
+    "conceptos_clave": ["ecuación de movimiento", "densidad de referencia", "Div T₀"],
+    "ejemplo_practico": "Ejemplo: sirve para plantear el equilibrio y las condiciones de borde sobre la pieza sin deformar.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Tensor de dos puntos",
+    "pregunta": "En (T₀)_ij, ¿a qué configuración pertenece cada índice?",
+    "opciones": {
+      "A": "Ambos a la configuración actual",
+      "B": "Ambos a la configuración de referencia",
+      "C": "i a la referencia (la normal) y j a la actual (la fuerza)",
+      "D": "i a la configuración actual (la fuerza) y j a la de referencia (la normal n₀)"
+    },
+    "respuesta": "D",
+    "explicacion": "T₀ es un tensor de dos puntos: lleva la normal de la referencia n₀ (índice j) y entrega la fuerza por unidad de área inicial, que vive en la configuración actual (índice i). Por mezclar ambas configuraciones no es simétrico en general. En componentes: (T₀)_ij = J T_im (F⁻¹)_jm.",
+    "pagina": 13,
+    "conceptos_clave": ["tensor de dos puntos", "primer P–K", "no simétrico"],
+    "ejemplo_practico": "Ejemplo: en el ejemplo 4.10.2, (T₀)₃₂ = 25 pero (T₀)₂₃ = 0.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Relación entre T̃ y T₀",
+    "pregunta": "¿Cuál es la relación entre el segundo y el primer tensor de Piola–Kirchhoff?",
+    "opciones": {
+      "A": "T̃ = F⁻¹ T₀, y la inversa es T₀ = F T̃",
+      "B": "T̃ = F T₀",
+      "C": "T̃ = T₀ Fᵀ",
+      "D": "T̃ = J T₀"
+    },
+    "respuesta": "A",
+    "explicacion": "Igualando df = F T̃ n₀ dA₀ con df = T₀ n₀ dA₀ y multiplicando por F⁻¹ se obtiene T̃ = F⁻¹T₀. Sustituyendo T₀ = J T (F⁻¹)ᵀ queda T̃ = J F⁻¹ T (F⁻¹)ᵀ. Las inversas son T₀ = F T̃ y T = (1/J) F T̃ Fᵀ.",
+    "pagina": 16,
+    "conceptos_clave": ["segundo P–K", "relaciones inversas", "F⁻¹"],
+    "ejemplo_practico": "Ejemplo: en el ejemplo 4.10.1, T̃₁₁ = ¼ · 25 = 6,25 MPa.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Cálculo con estiramiento uniaxial",
+    "pregunta": "Un cuerpo se estira con F = diag(2, 1, 1) y tiene Cauchy T₁₁ = 100 MPa (resto 0). ¿Cuánto vale T̃₁₁?",
+    "opciones": {
+      "A": "200 MPa",
+      "B": "100 MPa",
+      "C": "50 MPa",
+      "D": "25 MPa"
+    },
+    "respuesta": "C",
+    "explicacion": "J = 2·1·1 = 2 y F⁻¹ = diag(½, 1, 1). T₀ = J T (F⁻¹)ᵀ da (T₀)₁₁ = 2·100·½ = 100 MPa. Luego T̃ = F⁻¹T₀ da ½·100 = 50 MPa. Con la fórmula directa: T̃ = J F⁻¹ T (F⁻¹)ᵀ = 2·½·100·½ = 50.",
+    "pagina": 16,
+    "conceptos_clave": ["T̃ = J F⁻¹ T (F⁻¹)ᵀ", "jacobiano", "F diagonal"],
+    "ejemplo_practico": "Ejemplo: aquí la sección no cambia (solo se estira en x₁), pero J = 2, y por eso T₀ coincide con Cauchy y T̃ se reduce a la mitad.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Nanson inversa",
+    "pregunta": "En el ejemplo 4.10.2, el área actual unitaria con n = e₃ corresponde a un área inicial de dA₀ = 4 con n₀ = e₂. ¿Qué fórmula se usó?",
+    "opciones": {
+      "A": "dA n = dA₀ J (F⁻¹)ᵀ n₀",
+      "B": "dA₀ n₀ = (1/J) Fᵀ n dA",
+      "C": "dA₀ n₀ = J F n dA",
+      "D": "dA₀ = dA / J²"
+    },
+    "respuesta": "B",
+    "explicacion": "Como se conoce la configuración actual y se busca la de referencia, se usa la forma inversa de Nanson: dA₀ n₀ = (1/J) Fᵀ n dA. Con J = 1 y Fᵀ e₃ = (0, 4, 0) se obtiene dA₀ n₀ = (0, 4, 0), es decir n₀ = e₂ y dA₀ = 4.",
+    "pagina": 23,
+    "conceptos_clave": ["Nanson inversa", "Fᵀ", "área de referencia"],
+    "ejemplo_practico": "Ejemplo: con ese dA₀ = 4, t₀ = 25 e₃ tiene ¼ de la magnitud de t = 100 e₃.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Comprobación de resultados",
+    "pregunta": "Al terminar un problema, ¿qué igualdad sirve para comprobar que T, T₀ y T̃ están bien calculados?",
+    "opciones": {
+      "A": "T = T₀ = T̃",
+      "B": "t dA = t₀ dA₀ = F t̃ dA₀ = df",
+      "C": "t = t₀ = t̃",
+      "D": "J T = T₀ + T̃"
+    },
+    "respuesta": "B",
+    "explicacion": "La fuerza real df es una sola. Con Cauchy df = t dA, con el primer P–K df = t₀ dA₀, y con el segundo P–K df = F df̃ = F t̃ dA₀. Los vectores t, t₀ y t̃ son distintos entre sí, pero todos deben reproducir el mismo df.",
+    "pagina": 33,
+    "conceptos_clave": ["df", "comprobación", "t̃ dA₀"],
+    "ejemplo_practico": "Ejemplo: en el ejercicio final, F t̃ dA₀ = F(50, −50, 0) = (0, −100, 0) = df.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Deformaciones pequeñas",
+    "pregunta": "Si las deformaciones son pequeñas (F ≈ I y J ≈ 1), ¿qué ocurre con los tres tensores de esfuerzo?",
+    "opciones": {
+      "A": "T₀ y T̃ se anulan",
+      "B": "Coinciden entre sí y con Cauchy",
+      "C": "T̃ se vuelve antisimétrico",
+      "D": "Solo Cauchy se mantiene distinto de los otros dos"
+    },
+    "respuesta": "B",
+    "explicacion": "Con F ≈ I y J ≈ 1, las fórmulas T₀ = J T (F⁻¹)ᵀ y T̃ = J F⁻¹ T (F⁻¹)ᵀ se reducen a T₀ ≈ T y T̃ ≈ T. Por eso en elasticidad lineal no se distingue entre configuración inicial y actual y se trabaja solo con T.",
+    "pagina": 25,
+    "conceptos_clave": ["pequeñas deformaciones", "F ≈ I", "J ≈ 1"],
+    "ejemplo_practico": "Ejemplo: una viga de acero con flechas pequeñas se analiza con un solo tensor de esfuerzos.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Cuándo usar cada tensor",
+    "pregunta": "¿Cuál es el flujo típico de cálculo en sólidos con grandes deformaciones?",
+    "opciones": {
+      "A": "Cauchy con la ley constitutiva, luego T₀ y al final T̃ para diseñar",
+      "B": "T₀ con la ley constitutiva, luego Cauchy y al final T̃ para el equilibrio",
+      "C": "Se usa siempre solo Cauchy, sin transformar nada",
+      "D": "T̃ con la ley constitutiva, luego T₀ para el equilibrio en la referencia y al final Cauchy para diseñar"
+    },
+    "respuesta": "D",
+    "explicacion": "La ley constitutiva se escribe de forma natural con T̃ = f(C), con C = FᵀF. Luego se pasa a T₀ para el equilibrio y las condiciones de borde en la referencia (Div T₀ + ρ₀B = ρ₀a). Al final se pasa a Cauchy, el esfuerzo físico real, para criterios de falla y diseño.",
+    "pagina": 26,
+    "conceptos_clave": ["ley constitutiva", "elementos finitos", "diseño"],
+    "ejemplo_practico": "Ejemplo: en elementos finitos con formulación lagrangiana total se trabaja con T̃ y la deformación de Lagrange E*.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Interpretación de las columnas de F",
+    "pregunta": "En el ejercicio, F e₂ = (1, 0, 2). ¿Qué significa este vector?",
+    "opciones": {
+      "A": "Es la fuerza que actúa sobre la segunda cara",
+      "B": "Es la imagen de un elemento de línea inicial unitario en dirección e₂",
+      "C": "Es la normal actual de toda cara inicialmente perpendicular a e₂",
+      "D": "Es la segunda fila del tensor de Cauchy"
+    },
+    "respuesta": "B",
+    "explicacion": "El gradiente F transforma elementos de línea de referencia en elementos actuales: dx = F dX. Por tanto, F e₂ es la imagen de un segmento unitario inicial en dirección e₂. En el ejercicio se inclina y su longitud pasa a √5; no representa directamente una fuerza ni una normal.",
+    "pagina": 2,
+    "conceptos_clave": ["columnas de F", "elemento de línea", "deformación"],
+    "ejemplo_practico": "Una arista inicial de longitud 1 en dirección e₂ pasa a tener dirección (1, 0, 2) y longitud √5.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Tensor de Cauchy–Green derecho",
+    "pregunta": "En el ejercicio C₂₂ = 5. ¿Qué indica este valor para un segmento inicialmente unitario paralelo a e₂?",
+    "opciones": {
+      "A": "Su longitud actual es 5",
+      "B": "Su longitud actual es √5",
+      "C": "Su longitud actual es 1/5",
+      "D": "Su volumen es 5"
+    },
+    "respuesta": "B",
+    "explicacion": "C = FᵀF y C₂₂ = (F e₂)·(F e₂) = |F e₂|². Por tanto, si C₂₂ = 5, la longitud final del segmento inicialmente unitario es √5. C₂₂ mide el cuadrado del estiramiento en esa dirección, no el volumen.",
+    "pagina": 3,
+    "conceptos_clave": ["Cauchy–Green derecho", "estiramiento", "longitud"],
+    "ejemplo_practico": "Como F e₂ = (1, 0, 2), su longitud es √(1² + 2²) = √5.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Interpretación geométrica de C",
+    "pregunta": "En el ejercicio C₁₂ = 1. ¿Qué indica sobre las imágenes de las aristas inicialmente orientadas en e₁ y e₂?",
+    "opciones": {
+      "A": "Permanecen perpendiculares",
+      "B": "Ya no son perpendiculares",
+      "C": "Ambas desaparecen",
+      "D": "Su producto vectorial es cero"
+    },
+    "respuesta": "B",
+    "explicacion": "C₁₂ = (F e₁)·(F e₂). Un producto escalar distinto de cero indica que las dos imágenes no son perpendiculares. En este ejercicio F e₁ = (1, 0, 0) y F e₂ = (1, 0, 2), por lo que su producto es 1.",
+    "pagina": 3,
+    "conceptos_clave": ["C₁₂", "producto escalar", "cambio de ángulo"],
+    "ejemplo_practico": "Dos aristas inicialmente perpendiculares pueden dejar de serlo al deformarse el bloque.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Deformación de Green–Lagrange",
+    "pregunta": "¿Qué mide el tensor E* = ½(C − I)?",
+    "opciones": {
+      "A": "Los cambios de longitudes y ángulos respecto de la configuración de referencia",
+      "B": "Únicamente la rotación rígida del cuerpo",
+      "C": "La fuerza dividida por el área actual",
+      "D": "La velocidad de una partícula"
+    },
+    "respuesta": "A",
+    "explicacion": "E* es una medida de deformación expresada en la referencia. Como C = FᵀF compara productos escalares antes y después del movimiento, E* recoge cambios de longitudes y ángulos. Una rotación rígida pura tiene C = I y E* = 0.",
+    "pagina": 3,
+    "conceptos_clave": ["Green–Lagrange", "configuración de referencia", "cambio de forma"],
+    "ejemplo_practico": "Una arista que solo rota sin estirarse no produce deformación de Green–Lagrange por esa rotación.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Interpretación de la ley constitutiva",
+    "pregunta": "En el modelo de Saint Venant–Kirchhoff del ejercicio, ¿qué relaciona T̃ = λ tr(E*) I + 2μE*?",
+    "opciones": {
+      "A": "La deformación de Green–Lagrange con el segundo tensor de Piola–Kirchhoff",
+      "B": "La normal actual con el volumen inicial",
+      "C": "El tensor de Cauchy con la velocidad de rotación",
+      "D": "La densidad inicial con la fuerza de cuerpo"
+    },
+    "respuesta": "A",
+    "explicacion": "Esta ley constitutiva específica proporciona T̃ a partir de E* mediante las constantes del material λ y μ. Ambos tensores se expresan respecto de la referencia. No debe confundirse con una fórmula general para cualquier material.",
+    "pagina": 3,
+    "conceptos_clave": ["Saint Venant–Kirchhoff", "ley constitutiva", "segundo Piola–Kirchhoff"],
+    "ejemplo_practico": "Con λ = μ = 10 MPa y tr(E*) = 2, el término λ tr(E*) I vale 20 I MPa.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Simetría de los esfuerzos",
+    "pregunta": "En el ejercicio, ¿por qué el primer tensor de Piola–Kirchhoff puede ser no simétrico aunque T̃ y T sean simétricos?",
+    "opciones": {
+      "A": "Porque el equilibrio angular siempre exige que T₀ sea antisimétrico",
+      "B": "Porque T₀ mezcla direcciones actuales y de referencia, y T₀ = F T̃",
+      "C": "Porque J es negativo",
+      "D": "Porque la deformación es necesariamente nula"
+    },
+    "respuesta": "B",
+    "explicacion": "T₀ = F T̃ es un tensor de dos puntos: su primer índice se refiere a la fuerza actual y el segundo a la normal de referencia. No tiene por qué ser simétrico. El balance de momento angular exige la simetría de T en ausencia de pares de cuerpo; en el modelo del ejercicio T̃ también es simétrico.",
+    "pagina": 3,
+    "conceptos_clave": ["simetría", "tensor de dos puntos", "balance de momento angular"],
+    "ejemplo_practico": "En la solución (T₀)₁₂ = 70 MPa y (T₀)₂₁ = 0.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Transformación de superficies",
+    "pregunta": "¿Qué transforma directamente la fórmula de Nanson dA n = J F⁻ᵀ n₀ dA₀?",
+    "opciones": {
+      "A": "El vector de área orientada de referencia en el vector de área orientada actual",
+      "B": "Un segmento material en el vector fuerza",
+      "C": "La densidad en el tensor de Cauchy",
+      "D": "Una normal unitaria en otra normal unitaria sin ningún ajuste"
+    },
+    "respuesta": "A",
+    "explicacion": "Nanson transforma el producto de área y normal, no solo una normal unitaria. El módulo del resultado da dA y su dirección normalizada da n. Por eso hay que separar el cambio de área de la dirección de la nueva normal.",
+    "pagina": 4,
+    "conceptos_clave": ["fórmula de Nanson", "área orientada", "normal actual"],
+    "ejemplo_practico": "Si dA₀ = 1 y J F⁻ᵀ n₀ = (2, 0, −1), entonces dA = √5 y n = (2, 0, −1)/√5.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Normales y elementos de línea",
+    "pregunta": "¿Por qué no se usa generalmente F n₀ para obtener la normal actual de una cara?",
+    "opciones": {
+      "A": "Porque F transforma elementos de línea y no garantiza que F n₀ sea perpendicular a la cara deformada",
+      "B": "Porque F siempre es la matriz nula",
+      "C": "Porque las caras nunca cambian de orientación",
+      "D": "Porque todas las normales se conservan sin cambios"
+    },
+    "respuesta": "A",
+    "explicacion": "F transforma los vectores tangentes materiales. La normal debe seguir siendo perpendicular a los tangentes deformados y su dirección se obtiene con F⁻ᵀ n₀, seguida de normalización. El factor J afecta el área orientada en la fórmula de Nanson.",
+    "pagina": 4,
+    "conceptos_clave": ["normal a una superficie", "F⁻ᵀ", "tangentes deformados"],
+    "ejemplo_practico": "En el ejercicio F e₁ = e₁, pero la normal actual a la cara considerada es (2, 0, −1)/√5.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Comparación de tracciones",
+    "pregunta": "Para una misma cara material, ¿por qué t y t₀ son paralelos cuando la fuerza no es nula?",
+    "opciones": {
+      "A": "Porque siempre tienen la misma magnitud",
+      "B": "Porque t dA = t₀ dA₀ representa la misma fuerza real y las áreas son positivas",
+      "C": "Porque F es siempre simétrico",
+      "D": "Porque T₀ siempre coincide con T"
+    },
+    "respuesta": "B",
+    "explicacion": "La fuerza real puede escribirse df = t dA = t₀ dA₀ para la misma cara. Por tanto t₀ = (dA/dA₀)t. El factor de áreas es positivo, de modo que ambos vectores tienen la misma dirección y sentido, aunque sus magnitudes puedan diferir.",
+    "pagina": 5,
+    "conceptos_clave": ["tracción de Cauchy", "tracción nominal", "misma fuerza"],
+    "ejemplo_practico": "En la cara del ejercicio dA/dA₀ = √5, por lo que |t₀| = √5 |t|.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Interpretación del segundo Piola–Kirchhoff",
+    "pregunta": "¿Por qué la tracción T̃ n₀ no tiene que apuntar en la dirección de la fuerza real df?",
+    "opciones": {
+      "A": "Porque se expresa en la referencia y debe aplicarse F para obtener la fuerza real",
+      "B": "Porque siempre es perpendicular a df",
+      "C": "Porque no depende de la normal inicial",
+      "D": "Porque la fuerza real es siempre cero"
+    },
+    "respuesta": "A",
+    "explicacion": "Si t̃ = T̃ n₀, entonces la fuerza real es df = F t̃ dA₀. El vector t̃ está referido a la configuración inicial; la acción de F puede cambiar tanto su dirección como su magnitud. Por ello no debe interpretarse directamente como tracción real sobre la cara actual.",
+    "pagina": 5,
+    "conceptos_clave": ["segundo Piola–Kirchhoff", "fuerza real", "F t̃"],
+    "ejemplo_practico": "En el ejercicio t̃ = (20, 10, 0) MPa y F t̃ dA₀ = (30, 0, 20) MN para dA₀ = 1 m².",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Esfuerzo normal y cortante",
+    "pregunta": "Para obtener el esfuerzo normal y el cortante físicos sobre una cara actual, ¿qué tracción debe descomponerse?",
+    "opciones": {
+      "A": "La tracción de Cauchy t = Tn",
+      "B": "Siempre la tracción T̃ n₀ sin transformarla",
+      "C": "La normal inicial n₀",
+      "D": "El vector F⁻¹n₀"
+    },
+    "respuesta": "A",
+    "explicacion": "La tracción de Cauchy es fuerza real por unidad de área actual. Su componente normal es σₙ = t·n y la magnitud de la componente tangencial es τ = |t − σₙn|. Se necesita la normal actual unitaria n.",
+    "pagina": 5,
+    "conceptos_clave": ["tracción de Cauchy", "esfuerzo normal", "esfuerzo cortante"],
+    "ejemplo_practico": "En la cara analizada en el PDF, σₙ = 8 MPa y τ = 14 MPa.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Conservación de masa",
+    "pregunta": "Si un elemento material duplica su volumen y conserva su masa, ¿cómo cambia su densidad?",
+    "opciones": {
+      "A": "Se duplica",
+      "B": "Se reduce a la mitad",
+      "C": "No cambia",
+      "D": "Se cuadruplica"
+    },
+    "respuesta": "B",
+    "explicacion": "La conservación de masa da ρ dV = ρ₀ dV₀. Como dV = J dV₀, se obtiene ρ = ρ₀/J. Para J = 2 la densidad actual es ρ₀/2, siempre que se conserve la masa del elemento material.",
+    "pagina": 5,
+    "conceptos_clave": ["conservación de masa", "densidad", "jacobiano"],
+    "ejemplo_practico": "El bloque del ejercicio tiene J = 2 y por eso ρ/ρ₀ = 0,5.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Equilibrio y condiciones de borde",
+    "pregunta": "En el ejercicio, si T₀ es uniforme y no hay fuerzas de cuerpo ni aceleración, ¿qué implica Div T₀ = 0?",
+    "opciones": {
+      "A": "Que no hay esfuerzos ni fuerzas en ninguna superficie",
+      "B": "Que se satisface el equilibrio local, aunque puedan existir tracciones en el borde",
+      "C": "Que necesariamente J = 1",
+      "D": "Que el cuerpo tiene aceleración constante no nula"
+    },
+    "respuesta": "B",
+    "explicacion": "Un tensor T₀ constante tiene divergencia nula. Con fuerza de cuerpo y aceleración nulas, se satisface la ecuación local Div T₀ + ρ₀B = ρ₀a. Esto no obliga a que T₀ sea cero: las cargas superficiales pueden equilibrarse entre sí.",
+    "pagina": 5,
+    "conceptos_clave": ["equilibrio local", "Div T₀", "tracciones de borde"],
+    "ejemplo_practico": "Una barra sometida a fuerzas iguales y opuestas puede estar en equilibrio y tener esfuerzo interno no nulo.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Potencia de esfuerzos",
+    "pregunta": "¿Qué pares de tensores son conjugados en las expresiones de potencia del ejercicio?",
+    "opciones": {
+      "A": "T con D, T₀ con Ḟ y T̃ con Ė*",
+      "B": "T con F, T₀ con n y T̃ con J",
+      "C": "T con E*, T₀ con C y T̃ con n₀",
+      "D": "T, T₀ y T̃ únicamente entre sí"
+    },
+    "respuesta": "A",
+    "explicacion": "La potencia de esfuerzos por volumen actual puede escribirse T:D = (1/J) T₀:Ḟ = (1/J) T̃:Ė*. Cada tensor de esfuerzo debe combinarse con su tasa conjugada y con el factor de volumen adecuado.",
+    "pagina": 5,
+    "conceptos_clave": ["potencia de esfuerzos", "pares conjugados", "tasa de deformación"],
+    "ejemplo_practico": "El ejercicio obtiene 3,5 MPa/s con las tres expresiones por unidad de volumen actual.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Interpretación de Ḟ",
+    "pregunta": "En el ejercicio, ¿qué expresa Ḟ = 0,1 e₁⊗e₂ s⁻¹?",
+    "opciones": {
+      "A": "Que el coeficiente de X₂ en x₁ aumenta a razón de 0,1 por segundo",
+      "B": "Que el jacobiano vale necesariamente 0,1",
+      "C": "Que la densidad aumenta 0,1 kg/m³",
+      "D": "Que no existe movimiento"
+    },
+    "respuesta": "A",
+    "explicacion": "La única componente no nula indicada es Ḟ₁₂ = 0,1 s⁻¹. Como F₁₂ = ∂x₁/∂X₂, esta componente describe la tasa de cambio de ese coeficiente del movimiento en el instante considerado. No es el valor de J ni una densidad.",
+    "pagina": 5,
+    "conceptos_clave": ["tasa del gradiente de deformación", "componente Ḟ₁₂", "velocidad de deformación"],
+    "ejemplo_practico": "Si F₁₂ aumenta a esa tasa durante un intervalo suficientemente corto, cambia aproximadamente 0,1 por cada segundo.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Rotación rígida superpuesta",
+    "pregunta": "Si se superpone una rotación rígida Q y F' = QF, ¿qué ocurre con C = FᵀF?",
+    "opciones": {
+      "A": "C' = Q C",
+      "B": "C' = C, porque QᵀQ = I",
+      "C": "C' = 0",
+      "D": "C' siempre se duplica"
+    },
+    "respuesta": "B",
+    "explicacion": "Como Q es una rotación, QᵀQ = I. Entonces C' = (QF)ᵀ(QF) = FᵀQᵀQF = FᵀF = C. La rotación superpuesta cambia la orientación espacial, pero no los estiramientos medidos por C.",
+    "pagina": 6,
+    "conceptos_clave": ["rotación rígida", "objetividad", "Cauchy–Green derecho"],
+    "ejemplo_practico": "Girar todo el bloque deformado 90° no cambia las longitudes de sus aristas ni los ángulos entre ellas.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Transformación de esfuerzos ante rotación",
+    "pregunta": "Al superponer una rotación rígida Q en el ejercicio, ¿cómo se transforma el tensor de Cauchy?",
+    "opciones": {
+      "A": "T' = Q T Qᵀ",
+      "B": "T' = T para toda rotación",
+      "C": "T' = QᵀT sin multiplicar por Q a la derecha",
+      "D": "T' = 0"
+    },
+    "respuesta": "A",
+    "explicacion": "El tensor de Cauchy es espacial: al superponer una rotación rígida se transforma como T' = Q T Qᵀ. En cambio, para el modelo del ejercicio T̃' = T̃ porque C permanece igual, mientras que T₀' = Q T₀.",
+    "pagina": 6,
+    "conceptos_clave": ["objetividad", "tensor espacial", "rotación rígida"],
+    "ejemplo_practico": "Si el cuerpo gira, las componentes espaciales de la tensión cambian aunque el estado material solo haya rotado.",
+    "nivel_explicacion": "detallado"
+  },
+  {
+    "materia": "Tensorial",
+    "tema": "Límite lineal y rotaciones",
+    "pregunta": "¿Qué condición permite aproximar los tres tensores de esfuerzo entre sí en el límite usado por el PDF?",
+    "opciones": {
+      "A": "Que F esté cerca de I y J cerca de 1",
+      "B": "Solamente que J = 1, incluso si hay una rotación grande",
+      "C": "Que la fuerza sea necesariamente cero",
+      "D": "Que el área de referencia sea cero"
+    },
+    "respuesta": "A",
+    "explicacion": "Las relaciones entre T, T₀ y T̃ se aproximan a la identidad cuando F ≈ I y J ≈ 1. Tener solo J = 1 no basta: puede existir una rotación rígida grande o una cizalladura con volumen constante y F diferente de I.",
+    "pagina": 6,
+    "conceptos_clave": ["límite lineal", "rotaciones", "F ≈ I"],
+    "ejemplo_practico": "En el PDF se escala F − I por 10⁻³ y los tres tensores resultantes son próximos.",
+    "nivel_explicacion": "detallado"
+  }
+]

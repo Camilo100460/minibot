@@ -1,11 +1,12 @@
 const EXTRA_BLOCKS = [
   ['🏷️ 𝙎𝙏𝙄𝘾𝙆𝙀𝙍𝙎', [
-    '◦ 🏷️ .sticker', '◦ 🏷️ .stickers', '◦ ✏️ .remeta', '◦ 🏷️ .take',
+    '◦ 🏷️ .prueba / .s / .sticker / .stickers', '◦ ✏️ .remeta', '◦ 🏷️ .take',
     '◦ ⚙️ .setmeta', '◦ 🖼️ .sticker-toimg'
   ]],
   ['📥 𝘿𝙀𝙎𝘾𝘼𝙍𝙂𝘼𝙎', [
     '◦ 📱 .apps', '◦ 🎬 .fb', '◦ 📸 .ig', '◦ 🎵 .ytmp3',
-    '◦ 🎬 .ytmp4', '◦ 🎵 .soundcloud', '◦ 🎵 .scdl', '◦ 🖼️ .image', '◦ 🖼️ .img'
+    '◦ 🎬 .ytmp4', '◦ 🎵 .soundcloud', '◦ 🎵 .scdl', '◦ 🖼️ .image', '◦ 🖼️ .img',
+    '◦ 📚 .biblioteca [categoría]', '◦ 📖 .libro <número o nombre>', '◦ 🔍 .buscalibro <pregunta>'
   ]],
   ['👥 𝙂𝙍𝙐𝙋𝙊𝙎', [
     '◦ 🚫 .kick', '◦ 🚫 .expulsartodos', '◦ 🔇 .silenciar', '◦ 🔊 .desilenciar',
@@ -21,7 +22,7 @@ const EXTRA_BLOCKS = [
     '◦ 👑 .creator', '◦ 🔄 .reconnect', '◦ 🔄 .reboot', '◦ 📁 .viewplugin', '◦ 🔧 .fixed', '◦ 🤖 .botinfo'
   ]],
   ['🎮 𝙅𝙐𝙀𝙂𝙊𝙎', [
-    '◦ 🕵️ .doxeo', '◦ 🧠 .iqtest', '◦ 💖 .love'
+    '◦ 🕵️ .doxeo', '◦ 🧠 .iqtest', '◦ 💖 .love', '◦ 🔤 .ahorcado', '◦ 💞 .ship'
   ]]
 ]
 
@@ -37,7 +38,7 @@ let handler = async (m, { conn }) => {
 
   const menu = `📂 *𝘼𝘿𝙄𝘾𝙄𝙊𝙉𝘼𝙇𝙀𝙎*\n\n📌 *Hola,* @${m.sender.split('@')[0]}\n\n${blocks}`
 
-  const sentMessage = await conn.sendMessage(m.chat, {
+  await conn.sendMessage(m.chat, {
     image: { url: './nyan.gif' },
     caption: menu,
     mentions: [m.sender]

@@ -1,4 +1,4 @@
-const { useMultiFileAuthState, DisconnectReason, makeCacheableSignalKeyStore, fetchLatestBaileysVersion, Browsers } = (await import("@whiskeysockets/baileys"))
+const { useMultiFileAuthState, DisconnectReason, makeCacheableSignalKeyStore, fetchLatestBaileysVersion, fetchLatestWaWebVersion, Browsers } = (await import("@whiskeysockets/baileys"))
 import qrcode from "qrcode"
 import NodeCache from "node-cache"
 import fs from "fs"
@@ -191,7 +191,7 @@ export async function AYBot(options) {
       console.log(chalk.bold.redBright(`\n┆ Unhandled Rejection at: ${promise}, reason: ${reason}\n`))
     })
     const drmer = Buffer.from(drm1 + drm2, "base64")
-    let { version, isLatest } = await fetchLatestBaileysVersion()
+    let { version, isLatest } = await fetchLatestWaWebVersion().catch(() => fetchLatestBaileysVersion())
     const msgRetry = (MessageRetryMap) => { }
     const msgRetryCache = new NodeCache()
     let state, saveState, saveCreds
@@ -387,7 +387,7 @@ export async function AYBot(options) {
                 try {
           const botNumber = path.basename(pathAYBot)
           const configPath = path.join(pathAYBot, 'config.json')
-          let nombreBot = global.namebot || 'MAY-BOT'
+          let nombreBot = global.namebot || 'Mini Bot'
           let subConfig = { name: nombreBot, autoRead: false }
           
           if (fs.existsSync(configPath)) {

@@ -1,38 +1,43 @@
 const random = max => Math.floor(Math.random() * max)
-const randomIp = () => `${random(256)}.${random(256)}.${random(256)}.${random(256)}`
-const randomHex = length => Array.from({ length }, () => random(256).toString(16).padStart(2, '0')).join(':').toUpperCase()
+const pick = arr => arr[random(arr.length)]
+const hex = (pad = 2) => random(16 ** pad).toString(16).padStart(pad, '0')
 
-const getRandomValue = values => values[random(values.length)]
+const randomIp = () => `${1 + random(223)}.${random(256)}.${random(256)}.${1 + random(254)}`
+const randomIpv6 = () => Array.from({ length: 8 }, () => hex(4)).join(':')
+const randomMac = () => {
+  const oui = pick(['3C:52:82', 'F4:F2:6D', 'A4:5E:60', '00:1A:2B', 'D8:BB:C1'])
+  return `${oui}:${hex()}:${hex()}:${hex()}`.toUpperCase()
+}
+const sessionId = () => Array.from({ length: 16 }, () => hex(1)).join('').toUpperCase()
+
+const PORTS = [
+  '21/ftp', '22/ssh', '53/dns', '80/http', '443/https',
+  '3306/mysql', '3389/rdp', '8080/http-alt', '5900/vnc'
+]
+const ISPS = ['NetSim Telecom', 'FakeNet S.A.', 'Demo Broadband', 'Simulated Fiber Co.']
+const ROUTERS = ['TP-Link Archer (demo)', 'Huawei HG8245 (demo)', 'MikroTik hAP (demo)', 'ZTE F670 (demo)']
+const OS = ['Windows 11 (sim)', 'Android 14 (sim)', 'Ubuntu 22.04 (sim)', 'iOS 17 (sim)']
 
 let handler = async (m, { text }) => {
   const name = String(text || '').trim() || 'Usuario desconocido'
-  const fakeIp = randomIp()
-  const fakeData = {
-    ip: fakeIp,
-    ipv6: `fe80::${random(65536).toString(16)}:${random(65536).toString(16)}`,
-    mac: randomHex(6),
-    isp: getRandomValue(['ISP Ficticio', 'Internet Demo', 'Red Simulada']),
-    dns: randomIp(),
-    gateway: `192.${random(256)}.${random(256)}.1`,
-    router: getRandomValue(['Router Demo', 'TP-Link Ficticio', 'Network Box']),
-    device: getRandomValue(['WIN32-DEMO', 'Device Ficticio', 'SecureTech Demo']),
-    ports: `${random(10000)}, ${random(10000)}, ${random(10000)}`
-  }
+  const ports = Array.from(new Set(Array.from({ length: 3 }, () => pick(PORTS)))).join(', ')
 
-  const message = `🕵️ *DOXEO TERMINADO* 🕵️
-
-⚠️ • 𝙉𝙤 𝙩𝙤𝙙𝙤 𝙡𝙤 𝙦𝙪𝙚 𝙧𝙚𝙘𝙞𝙗𝙚 𝙙𝙚𝙗𝙚 𝙨𝙚𝙧 𝙧𝙚𝙥𝙡𝙞𝙘𝙖𝙙𝙤.
+  const message = `🕵️ *DOXEO COMPLETADO* 🕵️
 
 👤 *Objetivo:* ${name}
-🌐 *IP:* ${fakeData.ip}
-🔐 *IPv6:* ${fakeData.ipv6}
-💻 *MAC:* ${fakeData.mac}
-📡 *ISP:* ${fakeData.isp}
-🔎 *DNS:* ${fakeData.dns}
-🚪 *Gateway:* ${fakeData.gateway}
-📦 *Puertos:* ${fakeData.ports}
-📡 *Router:* ${fakeData.router}
-💿 *Dispositivo:* ${fakeData.device}`
+🆔 *Sesión:* ${sessionId()}
+⏱️ *Tiempo:* ${(2 + Math.random() * 3).toFixed(2)}s
+🌐 *IP:* ${randomIp()}
+🔐 *IPv6:* ${randomIpv6()}
+💻 *MAC:* ${randomMac()}
+📡 *ISP:* ${pick(ISPS)}
+🔎 *DNS:* ${randomIp()}
+🚪 *Gateway:* 192.168.${random(256)}.1
+📶 *Latencia:* ${10 + random(90)} ms | *TTL:* ${pick([64, 117, 128])}
+📦 *Puertos abiertos:* ${ports}
+📟 *Router:* ${pick(ROUTERS)}
+🖥️ *Sistema:* ${pick(OS)}
+`
 
   return m.reply(message)
 }

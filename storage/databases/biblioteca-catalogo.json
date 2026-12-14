@@ -1,0 +1,2425 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": 1,
+      "filename": "¡Chau pañales by Maritchu Seitún.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 2,
+      "filename": "¿Quieres ser neurofeliz Supera el miedo y la ansiedad Spanish Edition.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 3,
+      "filename": "1 ERO SARITA EJERCICIOS (1).pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 4,
+      "filename": "1 Todas Mis Estrellas Son Fugaces}}} Eleanor Rigby.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 5,
+      "filename": "1_4952017736608776763.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 6,
+      "filename": "1_5028631380414693719.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 7,
+      "filename": "1_5132350932192854775 (1).pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 8,
+      "filename": "01. Haunting Adeline - H.D Carlton (1) (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 9,
+      "filename": "1.1. Harry Potter y la piedra filosofal - J. K. Rowling.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 10,
+      "filename": "1.Crepusculo.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 11,
+      "filename": "1.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 12,
+      "filename": "1° CUADERNILLO COMPRENSIÓN LECTORA.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 13,
+      "filename": "1° detective mate.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 14,
+      "filename": "1° santillanalumnopdf.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 15,
+      "filename": "1er ciclo2 Matemáticas.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 16,
+      "filename": "2 alumno.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 17,
+      "filename": "02. Curso Básico de Reiki autor Adriana Testa.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 18,
+      "filename": "2° detective mate.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 19,
+      "filename": "2a2816794f024e5db45bd9d026848c8e.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 20,
+      "filename": "2do ciclo4 Matemáticas.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 21,
+      "filename": "3 Pideme-lo-que-quieras-o-dejame.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 22,
+      "filename": "3 variadasanimales.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 23,
+      "filename": "3. Basta de amores de mierda “EL PELA” GONZALO ROMERO (1).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 24,
+      "filename": "3er libro de la Saga-Cincuenta sombras liberadas-E. L. James.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 25,
+      "filename": "4. Seduciendo a Mr. Bridgerton - Julia Quinn (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 26,
+      "filename": "04.-seduciendo-a-mr-bridgerton.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 27,
+      "filename": "4.Crepusculo - Amanecer.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 28,
+      "filename": "4° detective mate.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 29,
+      "filename": "6 variadascoloreables.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 30,
+      "filename": "6° detective mate.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 31,
+      "filename": "8 variadasdulces.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 32,
+      "filename": "011av-lateralidad-izquierda-derecha-edufichas.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 33,
+      "filename": "50 Cápsulas de Amor Propio (Sara Espejo) (Z-Library).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 34,
+      "filename": "50 Cápsulas de Amor Propio Múltiples maneras de llegar a ti (Sara Espejo) (Z-Library).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 35,
+      "filename": "69 La inteligencia emocional en la familia(II).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 36,
+      "filename": "100citas nueva versión.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 37,
+      "filename": "101 Recetas de Pasteles.pdf",
+      "category": "Cocina"
+    },
+    {
+      "id": 38,
+      "filename": "80397691-Amigos-en-El-Bosque-Ana-Maria-Illanes.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 39,
+      "filename": "Abraza a la niña que fuiste - Marta Segrelles 231109 205209 (1).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 40,
+      "filename": "Abuela cuentanos un cuento - Tony Wolf.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 41,
+      "filename": "Actividades para alumnos con autismo.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 42,
+      "filename": "adjuntos_fichero_695712_f85eecff7d7e5afb.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 43,
+      "filename": "AFRONTAR LA DEPRESION - FRANCISCO FERRE (1).pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 44,
+      "filename": "Alas de hierro - Rebecca Yarros.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 45,
+      "filename": "Alegre, Celeste. ¡PICA! Un cuento para decir NO. (ESI )pdf.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 46,
+      "filename": "ALICIA en el país de las maravillas INICIAL.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 47,
+      "filename": "Alquiler de emociones - Hughes Carolina.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 48,
+      "filename": "Anamar Orihuela - Hambre de hombre Cuando construyes una relación de pareja desde el hambre de afecto, terminas destruyéndola-Aguilar (2017).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 49,
+      "filename": "Ángeles en mi cabello - Lorna Byrne.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 50,
+      "filename": "Anita Mejía arte antiestrés.pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 51,
+      "filename": "AprendermejorconGimnasiaCerebral1.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 52,
+      "filename": "arcoiris-de-letras (1).pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 53,
+      "filename": "Arte antiestrés - Villanos (1).pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 54,
+      "filename": "Asesinato-en-el-Orient-Express-Agatha-Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 55,
+      "filename": "Asesino-de-sombras-Val-McDermid.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 56,
+      "filename": "Bajo la misma estrella (John Green) (Z-Library).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 57,
+      "filename": "Basta de Amores de Mierda II.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 58,
+      "filename": "Besar a un Ángel.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 59,
+      "filename": "BIBLIOTECA DOCENTE.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 60,
+      "filename": "Bridgerton Felices para siempre (Juli... (z-lib.or.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 61,
+      "filename": "Browmies Serene Nature Coloring Book.pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 62,
+      "filename": "Buscando Esposa (Julia Quinn) (z-lib.org)-1.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 63,
+      "filename": "Cafe solo - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 64,
+      "filename": "Carlos Cuauhtémoc Sánchez - Un grito desesperado (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 65,
+      "filename": "Carlos Cuauhtémoc Sánchez Te desafío a disfrutar el amor.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 66,
+      "filename": "Cecelia Ahern - Como enamorarte.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 67,
+      "filename": "Charlie y la fábrica de chocolate - Roald Dahl.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 68,
+      "filename": "Cinco cerditos - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 69,
+      "filename": "Comfy Days.pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 70,
+      "filename": "Cómo ayudar a los niños a superar el estrés y la ansiedad Deborah.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 71,
+      "filename": "COMO SER UNA BRUJA MODERNA.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 72,
+      "filename": "controlar cualquier emoción - Antonio Barragan-1-1 (1).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 73,
+      "filename": "Coquito+Caligrafia.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 74,
+      "filename": "Corazon - Edmondo de Amicis (1).pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 75,
+      "filename": "Cosas que piensas cuando te - Amalia Andrade Arango.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 76,
+      "filename": "Creaturas Fantásticas (1).pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 77,
+      "filename": "Criadas y senoras - Kathryn Stockett.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 78,
+      "filename": "Cuaderno de repaso 2-Primaria Alumno formulario.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 79,
+      "filename": "Cuaderno de repaso 6-Primaria.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 80,
+      "filename": "Cuentos de los Hermanos Grimm 1.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 81,
+      "filename": "Cuentos de los Hermanos Grimm 2.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 82,
+      "filename": "Cuentos que cuidan.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 83,
+      "filename": "Cuentos-de-buenas-noches-para-ninas-rebeldes-2-Elena-Favilli.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 84,
+      "filename": "Cuídate para crecer - Ana Pérez.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 85,
+      "filename": "Cultivando Emociones - Educacion Emocional De 3 A 8 Años.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 86,
+      "filename": "CURAR EL CUERPO ELIMINAR EL DOLOR - John E. Sarno.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 87,
+      "filename": "CURSO DE SANACION AKÁSHICA. DAVID TOPÍ.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 88,
+      "filename": "CURSO INTRODUCCION A LA HERBOLARIA MEXICANA PRESENTACION MAGD 2019.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 89,
+      "filename": "Danza macabra - Stephen King.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 90,
+      "filename": "Daura, Florencia - ¡Es mio! Aprender a ser generoso.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 91,
+      "filename": "deja de ser tu Joe dispenza.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 92,
+      "filename": "Desfibrilador - Gilraen Eärfalas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 93,
+      "filename": "Despues del anochecer - Stephen King.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 94,
+      "filename": "Despues del funera - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 95,
+      "filename": "diario-emociones.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 96,
+      "filename": "druon-maurice-los-reyes-malditos-5-la-loba-de-francia (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 97,
+      "filename": "Ebook Yo Pude Tu Puedes.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 98,
+      "filename": "EL AGUA DE LA VIDA - Orinoterapia - John W. Armstrong.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 99,
+      "filename": "EL ARTE DE DIRIGIR EMPRESAS - DAMIAN FRONTERA-1.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 100,
+      "filename": "El cirujano de almas Luis Zueco.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 101,
+      "filename": "El club de las 5 de la mañana.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 102,
+      "filename": "El fantasma de Francisca.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 103,
+      "filename": "El librito azul.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 104,
+      "filename": "El miedo que acecha-H. P. Lovecraft.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 105,
+      "filename": "El misterio de Sans-Souci - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 106,
+      "filename": "El misterio del tren azul - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 107,
+      "filename": "El Misterioso Caso De Styles - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 108,
+      "filename": "El misterioso Sr Brown - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 109,
+      "filename": "El poder del ahora - Eckhart Tolle-1.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 110,
+      "filename": "El pudding de Navidad - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 111,
+      "filename": "El resplandor - Stephen King.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 112,
+      "filename": "El superzorro.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 113,
+      "filename": "El sutil arte de que te importe un carajo.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 114,
+      "filename": "El truco de los espejos - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 115,
+      "filename": "El tunel (2xhoja72) - Ernesto Sabato.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 116,
+      "filename": "el-duelo-gabriel-rolon.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 117,
+      "filename": "El-placebo-eres-tú.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 118,
+      "filename": "Elvis nunca se equivoca.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 119,
+      "filename": "Emociones - alegría.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 120,
+      "filename": "ESC0003-preescritura-vocales-edufichas.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 121,
+      "filename": "Espejo, Sara - 50 capsulas de amor propio.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 122,
+      "filename": "Estuche regalo colección Ana, la de Tejas Verdes (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 123,
+      "filename": "Estuche regalo colección Ana, la de Tejas Verdes.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 124,
+      "filename": "Etéreo.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 125,
+      "filename": "Felinos disney.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 126,
+      "filename": "FORMACIÓN CÍVICA 4to. 2020.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 127,
+      "filename": "Gabriel Garcia Marquez - La mala hora.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 128,
+      "filename": "Grado 2.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 129,
+      "filename": "Grado 4.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 130,
+      "filename": "Grado 6.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 131,
+      "filename": "Grufaló.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 132,
+      "filename": "Hábitos atómicos (James Clear) (z-lib.org).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 133,
+      "filename": "Hábitos-atómicos-James-Clear.pdf · versión 1.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 134,
+      "filename": "haciendo dibujitos en el fin del mundo el libro de la escuela para animadores.pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 135,
+      "filename": "Harry Potter saga completa.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 136,
+      "filename": "Harry Potter, saga completa - J. K. Rowling-1.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 137,
+      "filename": "hierbas Medicina.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 138,
+      "filename": "Inquebrantable Mi historia, a mi manera (Spanish Edition) (Jenni Rivera [Rivera, Jenni]) (z-lib.org).pdf",
+      "category": "Biografías y testimonios"
+    },
+    {
+      "id": 139,
+      "filename": "Intimidades masculinas - Walter Riso.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 140,
+      "filename": "Isabel Allende - Hija de la Fortuna.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 141,
+      "filename": "Jaque mate al amor - Ali Hazelwood.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 142,
+      "filename": "John Katzenbach - Retrato de Sangre.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 143,
+      "filename": "Juventud en éxtasis 2 (Carlos Cuauhtémoc Sánchez (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 144,
+      "filename": "JUVENTUD EN EXTASIS.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 145,
+      "filename": "La Búsqueda Onírica de la Desconocida Kadath-I.N.J. Culbad.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 146,
+      "filename": "La casa torcida - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 147,
+      "filename": "La felicidad Más allá de la ilusión (Gabriel Rolón).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 148,
+      "filename": "LA LEY DEL ESPEJO. NOGUCHI.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 149,
+      "filename": "La llamada de Cthulhu-Gou Tanabe.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 150,
+      "filename": "La Segunda Vida de Bree Tanner - Stephenie Meyer.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 151,
+      "filename": "La temporada de los ninos perdidos - Dot Hutchison.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 152,
+      "filename": "LA VACA DR CAMILO CRUZ.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 153,
+      "filename": "La venganza de Nofret - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 154,
+      "filename": "Las mujeres que aman demasiado Robin Norwood.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 155,
+      "filename": "las mujeres que aman demasiado.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 156,
+      "filename": "Las señoras del narco Amar en el infierno-repaired-compressed.pdf",
+      "category": "Biografías y testimonios"
+    },
+    {
+      "id": 157,
+      "filename": "LETRAMANIA 1 LA IMPRENTA MAYUSULA.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 158,
+      "filename": "LETRAMANIA 4 JUGAMOS Y ESCRIBIMOS CON CURSIVA.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 159,
+      "filename": "Libro El Tunel.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 160,
+      "filename": "Libro-Barbie.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 161,
+      "filename": "libro-de-lecturas-plan93-el-perrito.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 162,
+      "filename": "Libro-Graduadas (1).pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 163,
+      "filename": "lo-que-te-dire-cuando-te-vuelva-a-ver-albert-espinosa.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 164,
+      "filename": "Los elefantes pueden recordar - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 165,
+      "filename": "Los límites del amor - Walter Riso.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 166,
+      "filename": "LOS OJOS DE MI PRINCESA 02 Carlos Cuauhtemoc Sanchez.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 167,
+      "filename": "Los secretos del Gran Asador 3.pdf",
+      "category": "Cocina"
+    },
+    {
+      "id": 168,
+      "filename": "Los señores del narco.pdf",
+      "category": "Biografías y testimonios"
+    },
+    {
+      "id": 169,
+      "filename": "los-cuatro-acuerdos (1).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 170,
+      "filename": "Lovecraft-Hans Radionoff.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 171,
+      "filename": "LUNA NUEVA.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 172,
+      "filename": "Magia y rituales de la luna - Edain McCoy compressed compressed-339.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 173,
+      "filename": "Maxwell Maltz Psicocibernetica.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 174,
+      "filename": "Mi librito de lectoescritura Tomo II 231030 124146.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 175,
+      "filename": "Milagro en los Andes (Nando Parrado).pdf",
+      "category": "Biografías y testimonios"
+    },
+    {
+      "id": 176,
+      "filename": "Mis lecturas 2024 (1).pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 177,
+      "filename": "Mis lecturas 2024.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 178,
+      "filename": "Modelos de mujer - Almudena Grandes.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 179,
+      "filename": "Muerte en las nubes - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 180,
+      "filename": "Navidades tragicas - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 181,
+      "filename": "Necronomicon-William Messner-Loebs.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 182,
+      "filename": "Novia - Ali Hazelwood.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 183,
+      "filename": "numerologia alumno.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 184,
+      "filename": "Nuna sabe leer la mente - Orit Gidali.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 185,
+      "filename": "Ocho casos de Poirot - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 186,
+      "filename": "Once Minutos - Paulo Coelho.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 187,
+      "filename": "Orgullo y prejuicio-Jane Austen.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 188,
+      "filename": "Pachita-Jacobo-Greenberg.pdf",
+      "category": "Espiritualidad"
+    },
+    {
+      "id": 189,
+      "filename": "Padre Rico Padre Pobre - Robert T Kiyosaki.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 190,
+      "filename": "Peter Pan infantil J M Barrie.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 191,
+      "filename": "Pocket Room, Coco wyo.pdf",
+      "category": "Arte y colorear"
+    },
+    {
+      "id": 192,
+      "filename": "Ricardo Mariño - La noche de los muertos.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 193,
+      "filename": "Rojas Estape Marian Como Hacer Que Te Pa.pdf · versión 1.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 194,
+      "filename": "Sanando Heridas Mientras Rompo en Llanto - Jairo Guerrero.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 195,
+      "filename": "Sangre en la piscina - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 196,
+      "filename": "Sangre en la psicina - Christie, Agatha.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 197,
+      "filename": "Si las personas fueran constelaciones.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 198,
+      "filename": "Si Tan Solo Me Hubieras Amado-A.L.Mendez (5) (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 199,
+      "filename": "SILABAs llavero.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 200,
+      "filename": "SUPERANDO el DUELO Como superar la perdida de un ser amado Claudio.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 201,
+      "filename": "Tiende tu cama de William H. McRaven.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 202,
+      "filename": "toaz.info-este-dolor-no-es-mio-pr 3d460f4ce8457179efe4646cf8359752.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 203,
+      "filename": "toaz.info-libro-stone-fox-y-la-carrera-de-los-trineos-pr 1d21a7ff0fe072f73410ab23ddbe171f.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 204,
+      "filename": "Tomo 3.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 205,
+      "filename": "Transforma las heridas de tu infancia.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 206,
+      "filename": "Trazos y Letras 1 (4 años - PreKinder).pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 207,
+      "filename": "Un bonito cadaver - Christi Daugherty.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 208,
+      "filename": "Un narcisista, el amor y yo (Z-Library).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 209,
+      "filename": "Un triste cipres - Agatha Christie.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 210,
+      "filename": "Una niña llamada Ernestina.pdf",
+      "category": "Infantil y cuentos"
+    },
+    {
+      "id": 211,
+      "filename": "Valentía ll - Kelbin Torres.pdf",
+      "category": "Sin clasificar"
+    },
+    {
+      "id": 212,
+      "filename": "vamos a regreso a clases 1.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 213,
+      "filename": "vamos a regreso a clases 2.pdf",
+      "category": "Educación y actividades"
+    },
+    {
+      "id": 214,
+      "filename": "Vasitos - Aperitivos Salados en vasitos - Recopilación.pdf",
+      "category": "Cocina"
+    },
+    {
+      "id": 215,
+      "filename": "Veinte poemas de amor y una canción desesperada - Pablo Neruda.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 216,
+      "filename": "Venciendo Tu Ansiedad - Esther Solis.pdf",
+      "category": "Salud y bienestar"
+    },
+    {
+      "id": 217,
+      "filename": "Viviendo con un corazon roto.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 218,
+      "filename": "Vivir,amar y aprender.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 219,
+      "filename": "War Storm- Victoria Aveyard.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 220,
+      "filename": "Y colorín colorado, este cuento aún no se ha acabado.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 221,
+      "filename": "Y si quedamos como amigos - Elizab.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 222,
+      "filename": "_1 Scarlett St. Clair - A Touch Of Darkness.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 223,
+      "filename": "_1. Gorgeous Monster - Charity Ferrell.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 224,
+      "filename": "_1.El jardin de las mariposas - Dot Hutchison.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 225,
+      "filename": "_2.Las rosas de mayo - Dot Hutchison.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 226,
+      "filename": "_3.Los nios del verano - Dot Hutchison.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 227,
+      "filename": "_4.La temporada de los ninos perdidos - Dot Hutchison.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 228,
+      "filename": "_OceanofPDF.com_El_jardin_de_las_mariposas_Spanish_Edition_-_Dot_Hutchison.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 229,
+      "filename": "_OceanofPDF.com_No_apto_para_cobardes_Spanish_Edition_-_Heather_del_Rey.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 230,
+      "filename": "_OceanofPDF.com_Otra_vez_tu_Spanish_Edition_-_Alice_Kellen.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 231,
+      "filename": "_OceanofPDF.com_Tal_vez_tu_Spanish_Edition_-_Alice_Kellen.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 232,
+      "filename": "[1] Twisted love (Ana Huang).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 233,
+      "filename": "[2] Twisted Games(Ana Huang).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 234,
+      "filename": "[3] Twisted hate (Ana Huang).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 235,
+      "filename": "[4] Twisted lies (Ana Huang).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 236,
+      "filename": "0_5_Origins_Zodiac_Academy_Caroline_Peckham_&_Susanne_Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 237,
+      "filename": "00. Balada de pjaros cantores y - Suzanne Collins.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 238,
+      "filename": "0.5. Amanecer en la cosecha - Suzanne Collins.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 239,
+      "filename": "01 - Beautiful Venom - Rina Kent.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 240,
+      "filename": "01 Un otoo para perdonar - Morgane Moncomble.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 241,
+      "filename": "1_Zodiac_Academy;_The_Awakening_Serie_supernatural_beasts_and_bullies.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 242,
+      "filename": "01. Bellini Born - Siena Trap.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 243,
+      "filename": "1. Binding 13 - Chloe Walsh.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 244,
+      "filename": "1. Binding 13 - Chloe Walsh.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 245,
+      "filename": "01. Boss - Eva Munoz.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 246,
+      "filename": "1. El principe cruel - Holly Black.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 247,
+      "filename": "01. Hija de la tierra - Andrea Longarela.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 248,
+      "filename": "1. Lazos de Fuego - Saxney.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 249,
+      "filename": "01. Lethal Vows - T. L. Smith & Kia Carrington Russell.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 250,
+      "filename": "01. Lethal Vows - T.L. Smith & Kia Carrington-Russell.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 251,
+      "filename": "01. Little Stranger - Leigh Rivers.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 252,
+      "filename": "01. Los desastres vienen de a tres - Mariza Canto.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 253,
+      "filename": "01. Los juegos del hambre - Suzanne Collins.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 254,
+      "filename": "01. Loving the Liar - Lola King.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 255,
+      "filename": "01. Make Me - Summer O_toole.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 256,
+      "filename": "01. Mariposa - Lexie Axelson.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 257,
+      "filename": "1. No apto para estrellas - Heather Del Rey.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 258,
+      "filename": "01. Painted Scars - Neva Altaj.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 259,
+      "filename": "1. Rey de la ira - Ana Huang.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 260,
+      "filename": "01. Ruthless Obsession - Sara Moon.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 261,
+      "filename": "01. Starside - Alex Aster.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 262,
+      "filename": "1. The Awakening - The Vampire Diaries #1.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 263,
+      "filename": "1. The Deal - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 264,
+      "filename": "1. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 265,
+      "filename": "1.5 The Awakening as Told by the Bo - Caroline Peckham.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 266,
+      "filename": "01.La caricia de la ruina - Scarlett St.Clair.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 267,
+      "filename": "02 Un invierno para soar - Morgane Moncomble.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 268,
+      "filename": "2. El rey malvado - Holly Black.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 269,
+      "filename": "02. En llamas - Suzanne Collins.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 270,
+      "filename": "02. Falso Amor - Stephanie Archer.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 271,
+      "filename": "02. Hate Me - Summer O_toole.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 272,
+      "filename": "02. Hijos de la magia - Andrea Longarela.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 273,
+      "filename": "2. Keeping 13 - Chloe Walsh.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 274,
+      "filename": "2. Keeping 13 - Chloe Walsh.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 275,
+      "filename": "02. La balada de nunca jams - Stephanie Garber.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 276,
+      "filename": "02. Little liar - Leigh Rivers.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 277,
+      "filename": "2. No apto para artistas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 278,
+      "filename": "2. Rey de la soberbia - Ana Huang.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 279,
+      "filename": "02. Ruthless Fae - Caroline Peckham & Susanne Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 280,
+      "filename": "2. The Mistake - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 281,
+      "filename": "2. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 282,
+      "filename": "2.5 The Pact - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 283,
+      "filename": "02.A Touch Of Ruin - Scarlett St. Clair.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 284,
+      "filename": "03. A Touch Of Malice - Scarlett St. Clair.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 285,
+      "filename": "03. Cmplices - Stephanie Archer.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 286,
+      "filename": "03. Con todo - Navessa Allen.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 287,
+      "filename": "03. El corazon del rey - Karine Bernal Lobo.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 288,
+      "filename": "03. Hijas del nuevo mundo - Andrea Longarela.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 289,
+      "filename": "03. Keep Me - Summer O_toole.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 290,
+      "filename": "3. La reina de nada - Holly Black.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 291,
+      "filename": "3. Lonesome ridge - Maisey Yates.EPUB",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 292,
+      "filename": "3. Saving 6 - Chloe Walsh.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 293,
+      "filename": "3. Saving 6 - Chloe Walsh.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 294,
+      "filename": "03. Sinsajo - Suzanne Collins.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 295,
+      "filename": "03. Tempting Venom - Rina Kent.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 296,
+      "filename": "3. The Fury - The Vampire Diaries #3.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 297,
+      "filename": "03. The Reckoning - Caroline Peckham & Susanne Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 298,
+      "filename": "3. The Score - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 299,
+      "filename": "3. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 300,
+      "filename": "3.5 The Incident - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 301,
+      "filename": "04_Shadow_Princess_Caroline_Beckham_&_Susanne_Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 302,
+      "filename": "04. Dare Me - Summer O_Toole.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 303,
+      "filename": "4. Dark Reunion - The Vampire Diaries #4.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 304,
+      "filename": "04. Gloves Off - Stephanie Archer (TM).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 305,
+      "filename": "04. King of Sloth - Ana Huang.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 306,
+      "filename": "4. Redeeming 6 - Chloe Walsh.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 307,
+      "filename": "4. Redeeming 6 - Chloe Walsh.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 308,
+      "filename": "4. The Goal - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 309,
+      "filename": "04. The Mirror of Infinite Ending-Stephanie Garber.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 310,
+      "filename": "4. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 311,
+      "filename": "5 The vampire diaries,The Return Nightfall.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 312,
+      "filename": "05. Cursed Fated - Caroline Beckham & Susanne Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 313,
+      "filename": "5. Taming 7 - Chloe Walsh.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 314,
+      "filename": "5. Taming 7 - Chloe Walsh.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 315,
+      "filename": "5. The Legacy - (Off-Campus) - Elle Kennedy.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 316,
+      "filename": "05. The Wild Card - Stephanie Archer.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 317,
+      "filename": "5. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 318,
+      "filename": "6 The vampire diaries, The Return Shadow Souls.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 319,
+      "filename": "06_Caroline_Beckham_&_Susanne_Valenti_Zodiac_Academy_06_Fated_Throne.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 320,
+      "filename": "06. Percy Jackson y el Cliz de los Dioses - Rick Riordan.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 321,
+      "filename": "06. Releasing 10 - Chloe Walsh (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 322,
+      "filename": "06. Releasing 10 - Chloe Walsh.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 323,
+      "filename": "006. Verne - Veintemil Leguas de Viaje Submarino.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 324,
+      "filename": "6. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 325,
+      "filename": "7 the vampire diaries,The Return Midnight.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 326,
+      "filename": "07_Caroline_Beckham_&_Susanne_Valenti_Zodiac_Academy_07_Heartless.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 327,
+      "filename": "07. Percy jackson y la diosa de tres cabezas - Rick Riordan.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 328,
+      "filename": "7. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 329,
+      "filename": "8 The vampire diaries, The Hunters Phantom.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 330,
+      "filename": "08_Zodiac_Academy_8_Sorrow_and_Starlight_Caroline_Peckham_and_Susanne.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 331,
+      "filename": "8. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 332,
+      "filename": "8.5_Beyond The Evil - Caroline Peckhan - Susanne Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 333,
+      "filename": "9 The vampire diaries, The Hunters Moonsong.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 334,
+      "filename": "9. Restless Star  Caroline Peckhan - Susanne Valenti.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 335,
+      "filename": "9. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 336,
+      "filename": "10 The vampire diaries,The Hunters Destiny Rising.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 337,
+      "filename": "10. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 338,
+      "filename": "11 The vampire diaries, the salvation unseen.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 339,
+      "filename": "11. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 340,
+      "filename": "12. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 341,
+      "filename": "13. Unmasked - The Vampire Diaries, The Salvation #3.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 342,
+      "filename": "13. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 343,
+      "filename": "14. Zodiac Academy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 344,
+      "filename": "15_Blood_Lust_The_Vampire_Diaries,_Stefan's_Diaries_Prequel_#2.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 345,
+      "filename": "16_The_Craving_The_Vampire_Diaries,_Stefan's_Diaries_Prequel_#3.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 346,
+      "filename": "18_The_Asylum_The_Vampire_Diaries,_Stefan's_Diaries_Prequel_#5.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 347,
+      "filename": "19_The_Compelled_The_Vampire_Diaries,_Stefan's_Diaries_Prequel_#6.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 348,
+      "filename": "094. Verne - Un Expreso del Futuro.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 349,
+      "filename": "141428072-enciclopedia-de-plantas-medicinales-chevallier_compressed_compressed.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 350,
+      "filename": "A oscuras - Navessa Allen.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 351,
+      "filename": "Alas_de_onix_Empireo_3_Rebecca_Yarros.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 352,
+      "filename": "Amar sin escalas - Rebeca Stones.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 353,
+      "filename": "Amor en la tarde - Lisa Kleypas (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 354,
+      "filename": "Amor en la tarde - Lisa Kleypas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 355,
+      "filename": "Antes de diciembre-Joana Marcus.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 356,
+      "filename": "Asfixia - Alex Mrez.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 357,
+      "filename": "Aventura de... una noche [Libro #5]. - MarStark1.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 358,
+      "filename": "Campus Drivers Tomo 1-C. S Quill.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 359,
+      "filename": "Campus Drivers Tomo 2 C. S Quill.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 360,
+      "filename": "Campus Drivers Tomo 3- C. S Quill.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 361,
+      "filename": "Campus Drivers Tomo 4-C. S Quill.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 362,
+      "filename": "Campus Drivers Tomo 5-C. S Quill.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 363,
+      "filename": "codigo_penal_de_la_republica_argentina.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 364,
+      "filename": "Crescendo - Becca Fitzpatrick.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 365,
+      "filename": "De rodillas - Navessa Allen.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 366,
+      "filename": "Delightful Sins - Lola King.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 367,
+      "filename": "Despues de diciembre-Joana Marcus.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 368,
+      "filename": "DOC-20260928-WA0055.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 369,
+      "filename": "Dracula_(Bram_Stoker_[Stoker,_Bram])_(Z-Library).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 370,
+      "filename": "Dream Dark.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 371,
+      "filename": "El chico de arriba Marie Jenn .pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 372,
+      "filename": "El da de la Trilla - Rebecca Yarros.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 373,
+      "filename": "El guardian entre el centeno - J.D. Salinger.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 374,
+      "filename": "El perfume del rey - Karine Bernal Lobo.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 375,
+      "filename": "EL PROFESOR - MISS RED.EPUB",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 376,
+      "filename": "El Recluso- Freida McFadden.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 377,
+      "filename": "El_barco_del_laberinto_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 378,
+      "filename": "El_codigo_de_CRUEL_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 379,
+      "filename": "El_dia_que_el_volvio_Penelope_Ward.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 380,
+      "filename": "El_Palacio_de_los_Raros_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 381,
+      "filename": "Erase_una_vez_en_Navidad_Penelope_Ward.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 382,
+      "filename": "Ese_no_es_mi_nombre_Megan_Lally.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 383,
+      "filename": "Esposa por la maana_Lisa Kleypas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 384,
+      "filename": "Evangeline - Meera Kean.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 385,
+      "filename": "Finale - Becca Fitzpatrick.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 386,
+      "filename": "Hasta que nos quedemos sin estrellas - Inma Rubiales.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 387,
+      "filename": "Haunting_Adeline_Nunca_te_dejare_H_D_Carlton.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 388,
+      "filename": "Hbitos atmicos (James Clear) (z-lib.org).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 389,
+      "filename": "hermosa oscuridad 2.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 390,
+      "filename": "hermosas criaturas 1.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 391,
+      "filename": "hermoso caos 3.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 392,
+      "filename": "hermoso final 4.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 393,
+      "filename": "Hunting_Adeline_Te_encontrare_H_D_Carlton.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 394,
+      "filename": "Hush, Hush - Becca Fitzpatrick.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 395,
+      "filename": "Imperfectas navidades. Bienveni - Cherry Chic.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 396,
+      "filename": "Kings of Sin 05 - King of Envy - Ana Huang.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 397,
+      "filename": "La Chica de Abajo - Marie Jenn.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 398,
+      "filename": "La hija del veneno - Sheila Masterson.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 399,
+      "filename": "La historia de mi vida - Lucy Score.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 400,
+      "filename": "La mujer de arriba - Freida McFadden.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 401,
+      "filename": "La tierra heredada 1 - Tiempo d - Andrew Butcher (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 402,
+      "filename": "La_divina_comedia_Dante_Alighieri.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 403,
+      "filename": "Las cadenas del rey (Karine Bernal Lobo) .pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 404,
+      "filename": "Las luces de febrero-Joana Marcus.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 405,
+      "filename": "Lascivia. Libro 1 - Eva Munoz.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 406,
+      "filename": "Lascivia. Libro 2 - Eva Munoz.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 407,
+      "filename": "Lawless God - Lola King.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 408,
+      "filename": "Libro_de_las_Sombras_-_Migene_Gonzalez (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 409,
+      "filename": "Lujuria. Libro 1 - Eva Munoz.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 410,
+      "filename": "Lujuria. Libro 2 - Eva Munoz.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 411,
+      "filename": "Mafia Empire 01 - The Hermit - Michelle Heard.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 412,
+      "filename": "Mafia Empire 02 - The High Priestess - Michelle Heard.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 413,
+      "filename": "Mafia Empire 03 - Death - Michelle Heard.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 414,
+      "filename": "Mafia Empire 04 - The Empress - Michelle Heard.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 415,
+      "filename": "Mafia Empire 05 - The Devil - Michelle Heard.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 416,
+      "filename": "Maze_Runner_Correr_o_morir_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 417,
+      "filename": "Maze_Runner_Expedientes_secretos_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 418,
+      "filename": "Maze_Runner_La_cura_mortal_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 419,
+      "filename": "Maze_Runner_Prueba_de_fuego_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 420,
+      "filename": "Mi estpido niero - Blue Woods.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 421,
+      "filename": "Mine For A Moment - Catharina Maura.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 422,
+      "filename": "Mo (Serie Sueos n 2) - Mar Stark.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 423,
+      "filename": "Nuestro - Mar Stark.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 424,
+      "filename": "Nuestro lugar en el mundo - Inma Rubiales.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 425,
+      "filename": "Nunca mientas - Freida McFadden.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 426,
+      "filename": "Nunca mientas - Freida McFadden.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 427,
+      "filename": "Odioso_companero_de_piso_Penelope_Ward.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 428,
+      "filename": "One Last Kiss - Lola King.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 429,
+      "filename": "Petalos_de_papel_Iria_G_Parente.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 430,
+      "filename": "Por Los Fans - Nyla K.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 431,
+      "filename": "QUEEN (Eva Munoz) completo  (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 432,
+      "filename": "Querido_hermanastro_Penelope_Ward.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 433,
+      "filename": "Querido_vecino_Penelope_Ward.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 434,
+      "filename": "Rey de la codicia - Ana Huang.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 435,
+      "filename": "Rey de la envidia - Ana Huang.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 436,
+      "filename": "Rick Riordan 1.El Ladrn del Rayo.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 437,
+      "filename": "Rick Riordan 2.El Mar de los Monstruos.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 438,
+      "filename": "Rick Riordan 3.La Maldicin del Titan.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 439,
+      "filename": "Rick Riordan 4.La Batalla del Laberinto.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 440,
+      "filename": "Rick Riordan 5.El ltimo Hroe del Olimpo.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 441,
+      "filename": "Rose Hill 01 - Wild Love - Elsie Silver.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 442,
+      "filename": "Rose Hill 02 - Wild Eyes - Elsie Silver.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 443,
+      "filename": "Rose Hill 03- Wild Side - Elsie Silver.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 444,
+      "filename": "Rose Hill 04 - Wild Card - Elsie Silver.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 445,
+      "filename": "Save Me - Mona Kasten.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 446,
+      "filename": "Save us (Maxton Hall 03) (Mona Kasten) (Z-Library).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 447,
+      "filename": "Save You - Mona Kasten.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 448,
+      "filename": "Seduccion al amanecer - Lisa Kleypas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 449,
+      "filename": "Silencio - Becca Fitzpatrick.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 450,
+      "filename": "TE_VAS_A_MORIR_Y_TODAVA_NO_z_library_sk,_1lib_sk,_z_lib_sk.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 451,
+      "filename": "te-espero-en-el-fin-del-mundo-andrea-longarela.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 452,
+      "filename": "Tentacion al anochecer - Lisa Kleypas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 453,
+      "filename": "The Sinners  03 - Stolen By A Sinner - Michelle Heard (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 454,
+      "filename": "The Sinners 01 -Taken By A Sinner - Michelle Heard.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 455,
+      "filename": "The Sinners 02 - Owned By A Sinner - Michelle Heard.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 456,
+      "filename": "The Sinners 04 - Chosen By A Sinner - Michelle Heard.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 457,
+      "filename": "The Sinners 05 - Captured By A Sinner - Michelle Heard.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 458,
+      "filename": "Tierra - Eloy Moreno .pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 459,
+      "filename": "Todas las Hadas del Reino Laura Gallego.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 460,
+      "filename": "Todo lo que nunca fuimos (Alice Kellen).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 461,
+      "filename": "Tras_el_hielo_Stephanie_Archer.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 462,
+      "filename": "Tres meses-Joana Marcus.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 463,
+      "filename": "Tuya a medianoche - Lisa Kleypas.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 464,
+      "filename": "TUYO. [Libro #3]. - MarStark1.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 465,
+      "filename": "Umberto Eco El Nombre de la Rosa (1).pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 466,
+      "filename": "Un verano para recordar - Morgane Moncomble.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 467,
+      "filename": "Una Primavera para Florecer - _Morgane Moncomble.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 468,
+      "filename": "Virus_letal_James_Dashner.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 469,
+      "filename": "Wicca_Scott_Cunningham.epub",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 470,
+      "filename": "_1 Scarlett St. Clair - A Touch Of Darkness copy.pdf",
+      "category": "Novela y literatura"
+    },
+    {
+      "id": 471,
+      "filename": "01. Golden Chains - Luz K. Duque.epub",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 472,
+      "filename": "01. Golden Chains - Luz K. Duque.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 473,
+      "filename": "2 Un mundo sin principes  Soman Chainani.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 474,
+      "filename": "02. Golden Reign - Luz K. Duque.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 475,
+      "filename": "3 El ultimo para siempre  Soman Chainani.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 476,
+      "filename": "4 En busca de la gloria   Soman Chainani .pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 477,
+      "filename": "5 La bola de cristal del tiempo  Soman Chainani.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 478,
+      "filename": "6 Un rey verdadero   Soman Chainani.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 479,
+      "filename": "6 Un rey verdadero •  Soman Chainani.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 480,
+      "filename": "La_escuela_del_bien_y_del_mal_Soman_Chainani.pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 481,
+      "filename": "Luz K Duque - Golden Reign - Dark 8.epub",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 482,
+      "filename": "Perfectos_mentirosos_Mentiras_y_secretos_Alex_Mire (1).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 483,
+      "filename": "Perfectos_mentirosos_Peligros_y_verdades_Alex_Mire (1).pdf",
+      "category": "Desarrollo personal"
+    },
+    {
+      "id": 484,
+      "filename": "Te recojo a las seis - Maria Reus Huang.epub",
+      "category": "Desarrollo personal"
+    }
+  ]
+}

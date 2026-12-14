@@ -25,7 +25,7 @@ let handler = async (m, { conn, usedPrefix, text, isOwner }) => {
     return conn.reply(m.chat, `${line}  No se pudo identificar la sesión del bot.`, m, rcanal)
   }
 
-  global.db.data.settings[botKey] ||= {}
+  global.db.data.settings[botKey] = global.db.data.settings[botKey] || {}
   const settings = global.db.data.settings[botKey]
   if (!('autoread' in settings)) settings.autoread = true
 

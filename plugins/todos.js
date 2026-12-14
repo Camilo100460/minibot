@@ -8,7 +8,7 @@ const handler = async (m, { isOwner, isAdmin, conn, text, participants, args }) 
   const messageText = pesan ? pesan : 'Sin mensaje'
   const mentions = participants.map((a) => a.id)
 
-  let teks = `📣 𝙏𝘼𝙂𝘼𝙇𝙇 / 𝙄𝙉𝙑𝙊𝘾𝘼𝙍\n\n`
+  let teks = `📣< 𝙏𝘼𝙂𝘼𝙇𝙇 / 𝙄𝙉𝙑𝙊𝘾𝘼𝙍 />\n\n`
   teks += `💌 *MENSAJE:* ${messageText}\n\n`
   teks += `🎋 *INTEGRANTES:*\n`
 
@@ -16,7 +16,7 @@ const handler = async (m, { isOwner, isAdmin, conn, text, participants, args }) 
     teks += `┣⦁ @${mem.id.split('@')[0]}\n`
   }
 
-  teks += `\n*┗⦁ May - Bot*`
+  teks += `\n*┗⦁ Mini - Bot*`
 
   return await conn.sendMessage(m.chat, {
     text: teks,

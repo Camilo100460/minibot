@@ -478,5 +478,605 @@
     "pregunta": "¿Qué tiene dedos pero no es mano?",
     "respuesta": "pie",
     "categoria": "cuerpo"
+  },
+  {
+    "id": 81,
+    "pregunta": "¿Cómo se dice \"casa\" en inglés?",
+    "respuesta": "house",
+    "categoria": "ingles"
+  },
+  {
+    "id": 82,
+    "pregunta": "¿Cómo se dice \"perro\" en inglés?",
+    "respuesta": "dog",
+    "categoria": "ingles"
+  },
+  {
+    "id": 83,
+    "pregunta": "¿Cómo se dice \"gato\" en inglés?",
+    "respuesta": "cat",
+    "categoria": "ingles"
+  },
+  {
+    "id": 84,
+    "pregunta": "¿Cómo se dice \"libro\" en inglés?",
+    "respuesta": "book",
+    "categoria": "ingles"
+  },
+  {
+    "id": 85,
+    "pregunta": "¿Cómo se dice \"agua\" en inglés?",
+    "respuesta": "water",
+    "categoria": "ingles"
+  },
+  {
+    "id": 86,
+    "pregunta": "¿Cómo se dice \"comida\" en inglés?",
+    "respuesta": "food",
+    "categoria": "ingles"
+  },
+  {
+    "id": 87,
+    "pregunta": "¿Cómo se dice \"amigo\" en inglés?",
+    "respuesta": "friend",
+    "categoria": "ingles"
+  },
+  {
+    "id": 88,
+    "pregunta": "¿Cómo se dice \"escuela\" en inglés?",
+    "respuesta": "school",
+    "categoria": "ingles"
+  },
+  {
+    "id": 89,
+    "pregunta": "¿Cómo se dice \"manzana\" en inglés?",
+    "respuesta": "apple",
+    "categoria": "ingles"
+  },
+  {
+    "id": 90,
+    "pregunta": "¿Cómo se dice \"rojo\" en inglés?",
+    "respuesta": "red",
+    "categoria": "ingles"
+  },
+  {
+    "id": 91,
+    "pregunta": "¿Cómo se dice \"azul\" en inglés?",
+    "respuesta": "blue",
+    "categoria": "ingles"
+  },
+  {
+    "id": 92,
+    "pregunta": "¿Cómo se dice \"verde\" en inglés?",
+    "respuesta": "green",
+    "categoria": "ingles"
+  },
+  {
+    "id": 93,
+    "pregunta": "¿Cómo se dice \"libre\" o \"feliz\" en inglés?",
+    "respuesta": "happy",
+    "categoria": "ingles"
+  },
+  {
+    "id": 94,
+    "pregunta": "¿Cómo se dice \"grande\" en inglés?",
+    "respuesta": "big",
+    "categoria": "ingles"
+  },
+  {
+    "id": 95,
+    "pregunta": "¿Cómo se dice \"pequeño\" en inglés?",
+    "respuesta": "small",
+    "categoria": "ingles"
+  },
+  {
+    "id": 96,
+    "pregunta": "¿Cómo se dice \"día\" en inglés?",
+    "respuesta": "day",
+    "categoria": "ingles"
+  },
+  {
+    "id": 97,
+    "pregunta": "¿Cómo se dice \"noche\" en inglés?",
+    "respuesta": "night",
+    "categoria": "ingles"
+  },
+  {
+    "id": 98,
+    "pregunta": "¿Cómo se dice \"familia\" en inglés?",
+    "respuesta": "family",
+    "categoria": "ingles"
+  },
+  {
+    "id": 99,
+    "pregunta": "¿Cómo se dice \"madre\" en inglés?",
+    "respuesta": "mother",
+    "categoria": "ingles"
+  },
+  {
+    "id": 100,
+    "pregunta": "¿Cómo se dice \"padre\" en inglés?",
+    "respuesta": "father",
+    "categoria": "ingles"
+  },
+  {
+    "id": 101,
+    "pregunta": "¿Cómo se dice \"uno\" en inglés?",
+    "respuesta": "one",
+    "categoria": "ingles"
+  },
+  {
+    "id": 102,
+    "pregunta": "¿Cómo se dice \"cinco\" en inglés?",
+    "respuesta": "five",
+    "categoria": "ingles"
+  },
+  {
+    "id": 103,
+    "pregunta": "¿Cómo se dice \"diez\" en inglés?",
+    "respuesta": "ten",
+    "categoria": "ingles"
+  },
+  {
+    "id": 104,
+    "pregunta": "¿Cómo se dice \"gracias\" en inglés?",
+    "respuesta": "thank you",
+    "categoria": "ingles"
+  },
+  {
+    "id": 105,
+    "pregunta": "¿Cómo se dice \"por favor\" en inglés?",
+    "respuesta": "please",
+    "categoria": "ingles"
+  },
+  {
+    "id": 106,
+    "pregunta": "¿Cómo se dice \"buenos días\" en inglés?",
+    "respuesta": "good morning",
+    "categoria": "ingles"
+  },
+  {
+    "id": 107,
+    "pregunta": "¿Cómo se dice \"buenas noches\" en inglés?",
+    "respuesta": "good night",
+    "categoria": "ingles"
+  },
+  {
+    "id": 108,
+    "pregunta": "¿Cómo se dice \"ventana\" en inglés?",
+    "respuesta": "window",
+    "categoria": "ingles"
+  },
+  {
+    "id": 109,
+    "pregunta": "¿Cómo se dice \"silla\" en inglés?",
+    "respuesta": "chair",
+    "categoria": "ingles"
+  },
+  {
+    "id": 110,
+    "pregunta": "¿Cómo se dice \"maestro\" en inglés?",
+    "respuesta": "teacher",
+    "categoria": "ingles"
+  },
+  {
+    "id": 111,
+    "pregunta": "🎬 Adivina la película: 🚢🧊💔",
+    "respuesta": "titanic",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 112,
+    "pregunta": "🎬 Adivina la película: 🦁👑🌅",
+    "respuesta": "el rey leon",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 113,
+    "pregunta": "🎬 Adivina la película: 🐠🔍🌊 (el pez se llama Nemo)",
+    "respuesta": "buscando a nemo",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 114,
+    "pregunta": "🎬 Adivina la película: 🤠🧸🚀 (juguetes que cobran vida)",
+    "respuesta": "toy story",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 115,
+    "pregunta": "🎬 Adivina la película: 🦖🏝️🚙 (un parque de dinosaurios)",
+    "respuesta": "jurassic park",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 116,
+    "pregunta": "🎬 Adivina la película: 👸❄️⛄ (Elsa y Anna)",
+    "respuesta": "frozen",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 117,
+    "pregunta": "🎬 Adivina la película: 🐀👨‍🍳🍲 (una rata cocinera en París)",
+    "respuesta": "ratatouille",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 118,
+    "pregunta": "🎬 Adivina la película: 🤖🌱🚀 (un robot limpia la Tierra)",
+    "respuesta": "wall e",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 119,
+    "pregunta": "🎬 Adivina la película: 🎈🏠👴 (una casa vuela con globos; título corto)",
+    "respuesta": "up",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 120,
+    "pregunta": "🎬 Adivina la película: 🚗🏁⚡ (el corredor Rayo McQueen)",
+    "respuesta": "cars",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 121,
+    "pregunta": "🎬 Adivina la película: 🐼🥋🐉 (el guerrero Po)",
+    "respuesta": "kung fu panda",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 122,
+    "pregunta": "🎬 Adivina la película: 🟢👹👸🫏",
+    "respuesta": "shrek",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 123,
+    "pregunta": "🎬 Adivina la película: 🕷️🧑🏙️ (superhéroe arácnido; título en inglés)",
+    "respuesta": "spider man",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 124,
+    "pregunta": "🎬 Adivina la película: 🦇🧑🌃 (superhéroe de Gotham)",
+    "respuesta": "batman",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 125,
+    "pregunta": "🎬 Adivina la película: 👽📞🏠 (un extraterrestre quiere llamar a casa)",
+    "respuesta": "et",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 126,
+    "pregunta": "🎬 Adivina la película: 🏴‍☠️🚢🦜 (la saga de Jack Sparrow)",
+    "respuesta": "piratas del caribe",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 127,
+    "pregunta": "🎬 Adivina la película: 🦈🌊🏖️ (el clásico de Spielberg)",
+    "respuesta": "tiburon",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 128,
+    "pregunta": "🎬 Adivina la película: 🏠👦🎄 (Kevin se queda solo)",
+    "respuesta": "mi pobre angelito",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 129,
+    "pregunta": "🎬 Adivina la película: 🦸‍♂️🦸‍♀️👨‍👩‍👧‍👦 (una familia de superhéroes)",
+    "respuesta": "los increibles",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 130,
+    "pregunta": "🎬 Adivina la película: 🎸💀🌼 (Miguel visita el mundo de los muertos)",
+    "respuesta": "coco",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 131,
+    "pregunta": "🎬 Adivina la película: 🧞‍♂️🪔🕌 (la lámpara mágica)",
+    "respuesta": "aladdin",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 132,
+    "pregunta": "🎬 Adivina la película: 👧🐇🕳️🎩 (viaje al País de las Maravillas)",
+    "respuesta": "alicia en el pais de las maravillas",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 133,
+    "pregunta": "🎬 Adivina la película: 🐘👂🎪 (un elefante que vuela)",
+    "respuesta": "dumbo",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 134,
+    "pregunta": "🎬 Adivina la película: 👸👠🕛 (pierde un zapato de cristal)",
+    "respuesta": "la cenicienta",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 135,
+    "pregunta": "🎬 Adivina la película: 👩‍🦰🏹🐻 (Mérida, la arquera de Pixar)",
+    "respuesta": "valiente",
+    "categoria": "peliculas con emojis"
+  },
+  {
+    "id": 136,
+    "pregunta": "📚 Adivina el libro: 👦⚡🪄🪨 (primer libro de Harry Potter; título completo)",
+    "respuesta": "harry potter y la piedra filosofal",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 137,
+    "pregunta": "📚 Adivina el libro: 👑🪐🌹🦊 (un pequeño viajero de otros planetas)",
+    "respuesta": "el principito",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 138,
+    "pregunta": "📚 Adivina el libro: 👴🐟🌊 (novela de Hemingway)",
+    "respuesta": "el viejo y el mar",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 139,
+    "pregunta": "📚 Adivina el libro: 🐷🐴🐑🚜 (novela de George Orwell sobre una granja)",
+    "respuesta": "rebelion en la granja",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 140,
+    "pregunta": "📚 Adivina el libro: ⚔️🌬️🏰🐴 (el hidalgo de Cervantes; título corto)",
+    "respuesta": "don quijote de la mancha",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 141,
+    "pregunta": "📚 Adivina el libro: 🐋⚓🚢 (la ballena blanca)",
+    "respuesta": "moby dick",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 142,
+    "pregunta": "📚 Adivina el libro: 🧛‍♂️🦇🏰 (el conde de Transilvania)",
+    "respuesta": "dracula",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 143,
+    "pregunta": "📚 Adivina el libro: 🧑‍🔬⚡👹 (la novela de Mary Shelley)",
+    "respuesta": "frankenstein",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 144,
+    "pregunta": "📚 Adivina el libro: 🧭🏝️💰🏴‍☠️ (novela de Robert Louis Stevenson)",
+    "respuesta": "la isla del tesoro",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 145,
+    "pregunta": "📚 Adivina el libro: 🐇⌚🕳️🎩 (la aventura de Alicia)",
+    "respuesta": "alicia en el pais de las maravillas",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 146,
+    "pregunta": "📚 Adivina el libro: 👦🐺🌴🐻 (Mowgli y la selva)",
+    "respuesta": "el libro de la selva",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 147,
+    "pregunta": "📚 Adivina el libro: 🌍8️⃣0️⃣📅🎈 (un viaje alrededor del mundo)",
+    "respuesta": "la vuelta al mundo en 80 dias",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 148,
+    "pregunta": "📚 Adivina el libro: 2️⃣0️⃣0️⃣0️⃣0️⃣🌊🚢 (el Nautilus de Julio Verne)",
+    "respuesta": "veinte mil leguas de viaje submarino",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 149,
+    "pregunta": "📚 Adivina el libro: 👧📚🧠✨ (la niña lectora creada por Roald Dahl)",
+    "respuesta": "matilda",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 150,
+    "pregunta": "📚 Adivina el libro: 🍫🏭🎫 (Charlie y la fábrica de Willy Wonka)",
+    "respuesta": "charlie y la fabrica de chocolate",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 151,
+    "pregunta": "📚 Adivina el libro: 👴🏠🎈🎄👻 (Scrooge recibe visitas en Navidad)",
+    "respuesta": "cuento de navidad",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 152,
+    "pregunta": "📚 Adivina el libro: 👦🏝️✈️🐚 (novela de William Golding)",
+    "respuesta": "el señor de las moscas",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 153,
+    "pregunta": "📚 Adivina el libro: 💍🌋🧙‍♂️ (la trilogía de Tolkien)",
+    "respuesta": "el señor de los anillos",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 154,
+    "pregunta": "📚 Adivina el libro: 🐉💍🏔️ (Bilbo Bolsón y su aventura)",
+    "respuesta": "el hobbit",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 155,
+    "pregunta": "📚 Adivina el libro: 🦁🚪❄️🧙‍♀️ (título de la aventura de Narnia)",
+    "respuesta": "el leon la bruja y el ropero",
+    "categoria": "libros con emojis"
+  },
+  {
+    "id": 156,
+    "pregunta": "✍️ ¿Quién escribió «El principito»? Escribe su nombre completo.",
+    "respuesta": "antoine de saint exupery",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 157,
+    "pregunta": "✍️ ¿Quién escribió «Cien años de soledad»? Escribe nombre y apellidos.",
+    "respuesta": "gabriel garcia marquez",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 158,
+    "pregunta": "✍️ ¿Quién escribió «Don Quijote de la Mancha»? Escribe nombre y apellido.",
+    "respuesta": "miguel de cervantes",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 159,
+    "pregunta": "✍️ ¿Quién escribió «La casa de los espíritus»? Escribe nombre y apellido.",
+    "respuesta": "isabel allende",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 160,
+    "pregunta": "✍️ ¿Quién escribió «Rayuela»? Escribe nombre y apellido.",
+    "respuesta": "julio cortazar",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 161,
+    "pregunta": "✍️ ¿Quién escribió «El amor en los tiempos del cólera»? Escribe nombre y apellidos.",
+    "respuesta": "gabriel garcia marquez",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 162,
+    "pregunta": "✍️ ¿Quién escribió «Ficciones»? Escribe su nombre completo.",
+    "respuesta": "jorge luis borges",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 163,
+    "pregunta": "✍️ ¿Quién escribió «1984»? Escribe nombre y apellido.",
+    "respuesta": "george orwell",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 164,
+    "pregunta": "✍️ ¿Quién escribió «Orgullo y prejuicio»? Escribe nombre y apellido.",
+    "respuesta": "jane austen",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 165,
+    "pregunta": "✍️ ¿Quién escribió «Frankenstein»? Escribe nombre y apellido.",
+    "respuesta": "mary shelley",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 166,
+    "pregunta": "✍️ ¿Quién escribió «Drácula»? Escribe nombre y apellido.",
+    "respuesta": "bram stoker",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 167,
+    "pregunta": "✍️ ¿Quién escribió «Moby Dick»? Escribe nombre y apellido.",
+    "respuesta": "herman melville",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 168,
+    "pregunta": "✍️ ¿Quién escribió «El viejo y el mar»? Escribe nombre y apellido.",
+    "respuesta": "ernest hemingway",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 169,
+    "pregunta": "✍️ ¿Quién escribió «El retrato de Dorian Gray»? Escribe nombre y apellido.",
+    "respuesta": "oscar wilde",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 170,
+    "pregunta": "✍️ ¿Quién escribió «Crimen y castigo»? Escribe nombre y apellido.",
+    "respuesta": "fiodor dostoyevski",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 171,
+    "pregunta": "✍️ ¿Quién escribió «La metamorfosis»? Escribe nombre y apellido.",
+    "respuesta": "franz kafka",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 172,
+    "pregunta": "✍️ ¿Quién escribió «El nombre de la rosa»? Escribe nombre y apellido.",
+    "respuesta": "umberto eco",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 173,
+    "pregunta": "✍️ ¿Quién escribió «La sombra del viento»? Escribe su nombre completo.",
+    "respuesta": "carlos ruiz zafon",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 174,
+    "pregunta": "✍️ ¿Quién escribió «Los juegos del hambre»? Escribe nombre y apellido.",
+    "respuesta": "suzanne collins",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 175,
+    "pregunta": "✍️ ¿Quién escribió «Matilda»? Escribe nombre y apellido.",
+    "respuesta": "roald dahl",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 176,
+    "pregunta": "✍️ ¿Quién escribió «La vuelta al mundo en 80 días»? Escribe nombre y apellido en español.",
+    "respuesta": "julio verne",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 177,
+    "pregunta": "✍️ ¿Quién escribió «Alicia en el país de las maravillas»? Escribe el seudónimo del autor.",
+    "respuesta": "lewis carroll",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 178,
+    "pregunta": "✍️ ¿Quién escribió «El diario de Ana Frank»? Escribe nombre y apellido.",
+    "respuesta": "ana frank",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 179,
+    "pregunta": "✍️ ¿Quién escribió «Pedro Páramo»? Escribe nombre y apellido.",
+    "respuesta": "juan rulfo",
+    "categoria": "autores de libros"
+  },
+  {
+    "id": 180,
+    "pregunta": "✍️ ¿Quién escribió «La tregua»? Escribe nombre y apellido.",
+    "respuesta": "mario benedetti",
+    "categoria": "autores de libros"
   }
 ]

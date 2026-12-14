@@ -1,4 +1,4 @@
-# Pain Bot
+# Mini Bot
 
 **By Sunkovv**
 
@@ -16,11 +16,13 @@
 
 Bot de WhatsApp multi-dispositivo (Baileys). Descargas, IA, administración de grupos, RPG, stickers y más.
 
-El repositorio **incluye `node_modules`**. No es necesario ejecutar `npm install`: clona y arranca.
+Las dependencias deben instalarse en la plataforma donde se ejecutará el bot.
+No copies `node_modules` de Windows a Linux: algunos paquetes incluyen binarios nativos.
 
 ```
 git clone https://github.com/nexusday/pain-bot.git
 cd pain-bot
+npm install
 npm start
 ```
 
@@ -30,7 +32,7 @@ npm start
 | **Comunidad** | [Grupo de WhatsApp](https://chat.whatsapp.com/DlkiS0Xmqby3Rc8EBlL7k7) |
 | **Hosting** | [NexCodea — hosting para bot barato](https://clientes.nexcodea.com/) |
 | **Runtime** | Node.js 20+ |
-| **Dependencias** | Incluidas en el repo (`node_modules`) |
+| **Dependencias** | Instalar con npm en el equipo de destino |
 | **Licencia** | GPL-3.0-or-later |
 
 ---
@@ -57,10 +59,10 @@ npm start
 |------------|---------|
 | Node.js | 20 LTS o superior |
 | Git | versión reciente |
-| FFmpeg | recomendado (audio, video, stickers) |
+| FFmpeg y ffprobe | necesarios para stickers de video con audio |
 | Espacio | el clone es pesado por `node_modules` (~cientos de MB) |
 
-No hace falta `npm` salvo que quieras reinstalar dependencias a mano.
+Se necesita npm para instalar las dependencias en el sistema de destino.
 
 ---
 
@@ -71,10 +73,21 @@ Windows, Linux o macOS:
 ```bash
 git clone https://github.com/nexusday/pain-bot.git
 cd pain-bot
+npm install
 npm start
 ```
 
-Listo. Las dependencias ya vienen en el proyecto.
+Instala las dependencias en el propio servidor, especialmente si tiene un sistema
+operativo o arquitectura diferentes a los del equipo de origen.
+
+En Windows, instala FFmpeg si falta:
+
+```powershell
+winget install --id Gyan.FFmpeg --exact --scope user
+```
+
+Reinicia la terminal o VS Code después de instalarlo y verifica con
+`ffmpeg -version` y `ffprobe -version` antes de iniciar el bot.
 
 En Debian/Ubuntu, si te falta FFmpeg:
 
@@ -112,12 +125,13 @@ node -v && git --version
 
 ### Clonar y arrancar
 
-**No hace falta `npm install`.** Con clonar basta:
+Instala las dependencias en Termux:
 
 ```bash
 cd ~
 git clone https://github.com/nexusday/pain-bot.git
 cd pain-bot
+npm install --no-bin-links
 npm start
 ```
 
@@ -128,6 +142,28 @@ npm install --no-bin-links
 ```
 
 ---
+
+## Traslado a un servidor
+
+1. Detén el bot y guarda una copia privada del proyecto antes de trasladarlo.
+   Conserva `sessions/`, `Serbot/`, `storage/`, `scrim-data/`,
+   `scrim-data-team2/`, `cuadri-data-corp/`, `LIBROS/`, las imágenes y
+   `config.js`. Hay archivos ignorados o no incluidos en Git: clonar el
+   repositorio por sí solo no recupera todos los datos ni recursos locales.
+2. Transfiere los archivos de forma segura, sin publicar credenciales ni
+   sesiones. No hace falta copiar `node_modules/` ni `tmp/`; instala las
+   dependencias en el servidor con `npm install`. Usa almacenamiento persistente
+   y mantén una copia de seguridad independiente.
+3. Instala FFmpeg y ffprobe y arranca el bot desde la raíz del proyecto. No
+   ejecutes simultáneamente la misma sesión en ambos equipos.
+
+La IA de `.gpt`, `.chatgpt`, `.ia` y las menciones a Mini usa Obscurify
+(ver [IA con Obscurify](#ia-con-obscurify)).
+`.play`, `.spotify` y `.music` necesitan FFmpeg y una clave propia de Naufra
+configurada en la variable `NAUFRA_API_KEY`; no guardes la clave en el código.
+Naufra es un servicio externo de pago y recibe el enlace de YouTube. La duración
+máxima es de 15 minutos y el archivo descargado no debe superar 60 MB.
+Otras funciones también dependen de servicios externos y acceso a Internet.
 
 ## Vincular cuenta
 
@@ -163,7 +199,7 @@ code
 3. Elige **Vincular con número de teléfono**  
 4. Escribe el código de 8 dígitos que salió en la terminal  
 
-La sesión se guarda en `Sessions/`. Conserva esa carpeta si no quieres volver a vincular.
+La sesión se guarda en `sessions/`. Conserva esa carpeta si no quieres volver a vincular.
 
 > Tip: la primera vinculación hazla con `npm start` en primer plano para copiar el código con calma. Después puedes pasar a PM2.
 
@@ -180,7 +216,7 @@ npm install -g pm2
 cd ~/pain-bot
 ```
 
-**Importante:** vincula primero con `npm start` y el código. Cuando la sesión ya esté en `Sessions/`:
+**Importante:** vincula primero con `npm start` y el código. Cuando la sesión ya esté en `sessions/`:
 
 ```bash
 pm2 start index.js --name painbot
@@ -244,6 +280,95 @@ Prefijo por defecto: `.`
 
 Más comandos en `.menu` / `.menu2` dentro del chat.
 
+Con `.s`, responde a una imagen o video de hasta 7 segundos. Si el video tiene
+audio, se envía en el formato experimental de stickers con sonido; solo sonará
+en clientes de WhatsApp compatibles. Requiere `ffmpeg` y `ffprobe` en el PATH,
+con los codificadores `libwebp` y `libopus`. `.wm` conserva el audio de los
+stickers que el bot haya recibido o creado desde que se habilitó esta función.
+La caché local contiene claves de acceso a medios y no debe compartirse.
+
+Para jugar `.adivinanza`, responde citando el mensaje de la pregunta. Tienes
+60 segundos: una respuesta incorrecta recibe ❌ y la primera respuesta correcta
+gana entre 250 y 500 monedas. El creador debe esperar tres minutos para iniciar
+otra adivinanza.
+
+Los comandos requieren un prefijo, también para los owners. Un administrador
+puede habilitar comandos sin prefijo en su grupo con `.antiprefijo on` y volver
+a exigirlo con `.antiprefijo off`. Los comandos con prefijos especiales
+conservan su configuración.
+
+### Biblioteca
+
+Coloca los archivos PDF, EPUB, DOCX, DOC, TXT, PPTX, XLSX o ZIP en `LIBROS` o en
+una de sus carpetas de categoría:
+
+- `.biblioteca` muestra las categorías disponibles.
+- `.biblioteca <categoría>` lista los títulos y sus números; por ejemplo,
+  `.biblioteca Infantil y cuentos`.
+- `.libro <número>` o `.libro <nombre>` envía el archivo en el mismo chat. La búsqueda
+  por nombre admite fragmentos y no distingue mayúsculas ni tildes; si hay varias
+  coincidencias, muestra sus números. Para buscar por título un nombre compuesto
+  solo de dígitos, incluye `.pdf` (por ejemplo, `.libro 1.pdf`).
+  Si un título existe en varios formatos, aparecerán los números y formatos de
+  cada uno; también puedes especificar la extensión, por ejemplo `.libro historia.epub`.
+- `.buscalibro ¿está Harry Potter?` busca títulos del catálogo local. Si encuentra
+  un solo archivo lo envía; si encuentra varios, muestra sus números para elegir.
+  No lee el contenido de los archivos ni
+  envía preguntas o títulos a servicios externos; usa coincidencias de texto.
+
+Los números y categorías se guardan en `storage/databases/biblioteca-catalogo.json`.
+Haz una copia de ese archivo junto con los documentos: los números no se reutilizan cuando
+se retira un libro. Los archivos nuevos reciben un número y la categoría de su carpeta;
+los que se añaden directamente en `LIBROS` aparecen en «Sin clasificar». Se lee
+un nivel de carpetas y los cambios se detectan en la siguiente consulta, sin
+reiniciar. Si hay archivos idénticos con el mismo nombre en varias carpetas,
+el bot los muestra una sola vez. Si tienen el mismo nombre pero contenido
+diferente, avisa del conflicto: renómbralos para distinguirlos.
+Para cambiar la categoría de un libro existente, mueve su archivo a la carpeta deseada
+y edita su campo `category` en el catálogo sin cambiar su `id`. Si
+renombras un archivo, actualiza también su campo `filename` para conservar su número.
+No borres el catálogo ni cambies sus números. Si tras una interrupción queda el archivo
+`biblioteca-catalogo.json.lock`, elimina solo ese bloqueo después de detener todas
+las instancias del bot. Se aplican las restricciones generales del bot: en chats
+privados estos comandos están disponibles para el owner.
+
+### Liga de eliminatorias
+
+| Comando | Función |
+|---------|---------|
+| `.ligaabrir` | Inicia las eliminatorias. |
+| `.ligaequipo <nombre>` | Inscribe o actualiza un equipo enviando su logo. |
+| `.ligaquitar <nombre>` | Retira un equipo antes de iniciar las rondas. |
+| `.ligafotos` | Envía las imágenes de participantes y Mach Day. |
+| `.ligasorteo` | Vuelve a sortear los cruces antes de registrar resultados. |
+| `.ligacruces` | Anuncia los enfrentamientos y la sala de la ronda actual. |
+| `.ligapregunta` | Reanuda las preguntas privadas al creador. |
+| `.ligaganadores` | Recuerda que los resultados se registran por privado. |
+| `.ligacuadro` | Envía la imagen del cuadro actual. |
+| `.ligacampeona` | Envía las imágenes de la campeona y el cuadro final. |
+| `.ligareglas` | Envía las reglas. |
+| `.ligadeshacer` | El creador deshace los resultados de la última ronda y recibe de nuevo las preguntas. |
+| `.ligacerrar` | Finaliza las eliminatorias activas. |
+| `.ligainfo` | Muestra la versión y el estado de las plantillas. |
+
+Al inscribirse los ocho equipos, el bot envía al creador de la liga preguntas
+por privado con botones para elegir a la ganadora de cada enfrentamiento. Solo
+el creador puede responder; el bot pregunta de nuevo en cada ronda y anuncia los
+resultados en el grupo. El registro por nombres o números en el grupo ya no está
+disponible, incluidos los alias antiguos. Si no llegan las preguntas, el creador
+puede usar `.ligapregunta` en el grupo para reintentarlo.
+
+---
+
+## IA con Obscurify
+
+Los comandos `.ia`, `.gpt` y `.chatgpt`, y las menciones a “Mini” usan la API
+de Obscurify en modo invitado, sin clave. Las preguntas y hasta diez mensajes
+anteriores se envían al proveedor externo; evita compartir información sensible.
+El historial se separa por chat y solo se conserva en memoria hasta reiniciar el
+bot. La disponibilidad y los límites por dirección IP dependen de Obscurify.
+Las consultas generales de `.bot` usan por separado la API de Delirius.
+
 ---
 
 ## Estructura
@@ -256,9 +381,9 @@ pain-bot/
 ├── handler.js        Mensajes y comandos
 ├── plugins/          Comandos (hot reload)
 ├── lib/              Utilidades y modos
-├── node_modules/     Dependencias (incluidas en el repo)
+├── node_modules/     Dependencias instaladas localmente
 ├── storage/          Datos persistentes
-├── Sessions/         Sesión de WhatsApp (no versionar)
+├── sessions/         Sesión de WhatsApp (no versionar)
 └── package.json
 ```
 
@@ -275,9 +400,9 @@ npm start
 # o: pm2 restart painbot
 ```
 
-No hace falta `npm install` tras el pull mientras `node_modules` venga actualizado en el repo.
+Ejecuta `npm install` después de actualizar si cambiaron las dependencias.
 
-Haz backup de `Sessions/` y de tu `config.js` antes de un `git pull` si tocaste owners o APIs.
+Haz una copia de seguridad de la sesión, los datos y `config.js` antes de actualizar.
 
 ---
 
@@ -290,7 +415,7 @@ Escribe `code` (no `qr`) cuando pregunte el método. Cierra otras instancias del
 Pide uno nuevo reiniciando. En WhatsApp usa *Vincular con número de teléfono*, no el escáner de cámara.
 
 **Error de módulos / “Cannot find module”**  
-El repo ya trae `node_modules`. Si falta o está dañado:
+Si faltan módulos o están dañados, instálalos en el equipo actual:
 
 ```bash
 # PC
@@ -301,12 +426,8 @@ npm install --no-bin-links
 ```
 **Sesión cerrada / logged out**
 
-```bash
-rm -rf Sessions
-npm start
-```
-
-Vuelve a vincular con el código de 8 dígitos.
+Guarda primero una copia privada de `sessions/`. Si WhatsApp cerró la sesión,
+será necesario volver a vincular con el código de 8 dígitos.
 
 **El bot no responde en un grupo**  
 Revisa si está desactivado, silenciado o si faltan permisos de admin para comandos de grupo.
@@ -322,11 +443,11 @@ Uso personal o educativo. Respeta las [políticas de WhatsApp](https://www.whats
 
 | | |
 |---|---|
-| **Proyecto** | Pain Bot |
+| **Proyecto** | Mini Bot |
 | **By** | Sunkovv |
 | **Núcleo** | [Baileys](https://github.com/WhiskeySockets/Baileys) (WhiskeySockets) |
 | **Repositorio** | https://github.com/nexusday/pain-bot.git |
 
 ---
 
-*Pain Bot — By Sunkovv*
+*Mini Bot — By Sunkovv*

@@ -72,7 +72,7 @@ let handler = async (m, { conn }) => {
       }
     }
 
-    let nombreBot = global.namebot || 'MAY-BOT'
+    let nombreBot = global.namebot || 'Mini Bot'
     if (fs.existsSync(configPath)) {
       try {
         const config = JSON.parse(fs.readFileSync(configPath, 'utf-8'))

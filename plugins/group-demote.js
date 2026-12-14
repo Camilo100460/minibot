@@ -1,4 +1,5 @@
-﻿import { findGroupParticipant } from '../lib/group-participant.js'
+﻿import { findGroupParticipant, senderJidCandidates } from '../lib/group-participant.js'
+import { getAntiDemote, isAntiDemoteExempt, punishDemoter } from '../lib/anti-demote.js'
 
 let handler = async (m, { conn, args, participants, isAdmin, isOwner, isPrems, usedPrefix, command }) => {
 
@@ -18,7 +19,7 @@ let handler = async (m, { conn, args, participants, isAdmin, isOwner, isPrems, u
   }
 
   if (!m.isGroup) return conn.sendMessage(m.chat, {
-    text: '[❗] Este comando solo puede ser usado en grupos.',
+    text: '> _*[❗] Este comando solo puede ser usado en grupos.*_',
     contextInfo: {
       ...rcanal.contextInfo
     }
@@ -27,7 +28,7 @@ let handler = async (m, { conn, args, participants, isAdmin, isOwner, isPrems, u
   
   if (!m.mentionedJid || m.mentionedJid.length === 0) {
     return conn.sendMessage(m.chat, {
-      text: `[❗] Debes mencionar a un usuario para poder quitar admin.\n\n> *Ejemplo:* ${usedPrefix + command} @usuario`,
+      text: `> _*[❗] Debes mencionar a un usuario para poder quitar admin.*_\n\n> *Ejemplo:* ${usedPrefix + command} @usuario`,
       contextInfo: {
         ...rcanal.contextInfo
       }
@@ -62,6 +63,13 @@ let handler = async (m, { conn, args, participants, isAdmin, isOwner, isPrems, u
     }, { quoted: m })
   }
   
+  const antiDemote = getAntiDemote(m.chat)
+  const actorJids = senderJidCandidates(m, conn)
+  if (antiDemote.enabled && !isAntiDemoteExempt(conn, antiDemote, actorJids)) {
+    await punishDemoter(conn, m.chat, actorJids, who)
+    return
+  }
+
   await conn.groupParticipantsUpdate(m.chat, [who], 'demote')
   
   return conn.sendMessage(m.chat, {
